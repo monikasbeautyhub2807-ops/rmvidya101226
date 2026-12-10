@@ -1,0 +1,831 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM-Vidya — Computer MCQ Test Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gurmukhi:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <meta name="description" content="Browse and launch Computer MCQ test sets covering MS Office, Windows, Internet, and Networking on RM-Vidya." />
+  <meta property="og:title" content="RM-Vidya — Computer MCQ Test Dashboard" />
+  <meta property="og:description" content="Browse and launch Computer MCQ test sets covering MS Office, Windows, Internet, and Networking on RM-Vidya." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="/src/scripts/site-common.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant relative z-40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-1.5 flex flex-wrap items-center justify-between sm:justify-end gap-2 sm:gap-gutter-md">
+        <div id="google_translate_element" class="relative group">
+          <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-2.5 py-1 shadow-sm text-label-sm font-label text-light-on-surface hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline text-light-on-surface-variant">Google Translate:</span>
+            <span data-design-text-token="label-sm" class="font-bold text-light-primary">English</span>
+            <span class="material-symbols-outlined text-body-sm text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="hidden group-hover:block group-focus-within:block absolute left-0 sm:left-auto sm:right-0 top-full pt-1.5 w-56 z-50">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl py-1.5 flex flex-col">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Select Language</span>
+                <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">g_translate</span>
+              </div>
+              <a href="#lang-en" class="flex items-center justify-between px-3 py-2 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                <span data-design-text-token="label-sm">English</span>
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </a>
+              <a href="#lang-hi" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">हिन्दी (Hindi)</span>
+              </a>
+              <a href="#lang-pa" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">ਪੰਜਾਬੀ (Punjabi)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <span class="hidden sm:inline-block h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+
+        <a href="/login.html" class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">login</span>
+          <span data-design-text-token="label-sm">Login / Register</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-2.5 sm:py-3 flex items-center justify-between gap-3 lg:gap-gutter-lg">
+        <a href="/index.html" class="rmvidya-brand-lockup flex items-center gap-2.5 sm:gap-gutter-sm shrink-0">
+          <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem Logo" class="rmvidya-emblem-ring w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full object-cover shrink-0">
+          <div class="flex flex-col">
+            <span data-design-text-token="display-sm" class="rmvidya-brand-wordmark font-headline text-2xl sm:text-4xl lg:text-[44px] font-bold whitespace-nowrap"><span class="rmvidya-brand-rm">RM</span><span class="rmvidya-brand-dash">-</span><span class="rmvidya-brand-vidya">Vidya</span></span>
+            <span data-design-text-token="label-sm" class="rmvidya-brand-motto font-devanagari text-label-sm font-bold text-light-tertiary mt-1">ज्ञान से नई उड़ान</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Computer, Steno &amp; Typing Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-4 xl:gap-6">
+          <a href="/index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/#about" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">About RM-Vidya</span>
+          </a>
+          <div class="relative group" data-courses-dropdown>
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Courses</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-64 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="/mcq-dashboard.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                  <span data-design-text-token="label-sm">Computer MCQ Test</span>
+                </a>
+                <a href="/mcq-dashboard.html?tab=govt-exam" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Govt. Exam Preparation Mock Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/typing-test.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Typing Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/stenography-test.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Stenography Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/competitive-exams.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Competitive Exams &amp; Govt. Jobs</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="relative group">
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+              <span data-design-text-token="label-lg">MS-Office</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="/ms-office.html?app=word" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#1E3E70] hover:bg-blue-50 font-bold"><span>MS-Word</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">description</span></a>
+                <a href="/ms-office.html?app=excel" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#155231] hover:bg-emerald-50 font-bold"><span>MS-Excel</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">table_chart</span></a>
+                <a href="/ms-office.html?app=powerpoint" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#8C331C] hover:bg-orange-50 font-bold"><span>MS-PowerPoint</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span></a>
+              </div>
+            </div>
+          </div>
+          <a href="/#guidance" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Guidance Videos</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-gutter-sm shrink-0">
+          <a data-component-id="button-icon" data-component-type="button" data-component-variant="icon" href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp (+91 9992502807)" title="Chat on WhatsApp: +91 9992502807" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-tertiary text-light-on-tertiary shadow-md hover:-translate-y-0.5 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary transition-transform duration-state-change ease-state-change">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path>
+            </svg>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" onclick="const d=document.getElementById(&#39;mobile-nav-drawer&#39;); const open=d.classList.contains(&#39;hidden&#39;); d.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(open));" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 sm:px-page-margin py-3">
+        <div class="flex flex-col gap-1">
+          <a href="/index.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Home</a>
+          <a href="/mcq-dashboard.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-primary bg-light-surface-container-lowest">Computer MCQ Tests</a>
+          <a href="/mcq-dashboard.html?tab=govt-exam" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Govt. Exam Preparation Mock Tests</a>
+          <a href="/typing-test.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Typing Test</a>
+          <a href="/ms-office.html?app=word" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-[#1E3E70] hover:bg-light-surface-container-lowest">MS-Office (Word, Excel &amp; PowerPoint)</a>
+          <a href="/stenography-test.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Stenography Test</a>
+          <a href="/competitive-exams.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Competitive Exams &amp; Govt. Jobs</a>
+          <a href="/results.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">My Results</a>
+          <a href="/login.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Login / Register</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="mcq-dashboard" class="flex-1 bg-light-surface surface-3d-texture">
+      <!-- Course Fee Access Guard (shown only when logged-in candidate hasn't paid for Computer MCQ) -->
+      <div id="course-fee-lock-banner" class="hidden max-w-3xl mx-auto my-8 px-4 sm:px-page-margin">
+        <div class="card-3d-metric border-2 border-light-error rounded-lg p-6 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-2 text-light-error">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">lock</span>
+            <h2 class="font-headline text-headline-md">Course Locked — Fee Not Paid</h2>
+          </div>
+          <p id="course-lock-message" class="font-body text-body-md text-light-on-surface-variant">You are logged in, but your paid plan does not include Computer MCQ Tests.</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="/login.html" class="btn-3d-navy px-4 py-2.5 rounded-sm text-light-on-primary font-label text-label-sm">Go to My Paid Course(s)</a>
+            <a href="/register.html" class="btn-3d-gold px-4 py-2.5 rounded-sm text-white font-label text-label-sm">Register &amp; Pay Fee for This Course</a>
+          </div>
+        </div>
+      </div>
+      <script>
+        document.addEventListener('DOMContentLoaded', function(){
+          try{
+            var sp = new URLSearchParams(window.location.search);
+            var isGovtTab = sp.get('tab') === 'govt-exam';
+            var raw = localStorage.getItem('rmvidya_active_candidate');
+            var cand = raw ? JSON.parse(raw) : null;
+            var hasAccess = cand && Array.isArray(cand.paidCourses) && cand.paidCourses.indexOf('computer-mcq') !== -1;
+            var isDemo = sp.get("demo") === "1";
+            if(!hasAccess && !isDemo && !isGovtTab){
+              var b = document.getElementById('course-fee-lock-banner');
+              var m = document.getElementById('mcq-dashboard');
+              var msg = document.getElementById('course-lock-message');
+              if(msg && !cand){
+                msg.textContent = 'You are not registered or signed in. Please register and pay course fees to open Computer MCQ Tests (or open Govt. Exam Preparation Mock Tests directly).';
+              }
+              if(b && m){
+                Array.prototype.forEach.call(m.children, function(el){ if(el !== b && el.tagName !== 'SCRIPT'){ el.classList.add('hidden'); el.style.display = 'none'; } });
+                b.classList.remove('hidden');
+                b.style.display = '';
+              }
+            }
+          }catch(e){}
+        });
+      </script>
+
+      <!-- Dashboard Header Banner with Candidate Photo -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface-variant">
+              <a href="/index.html" class="hover:text-light-primary">Home</a>
+              <span aria-hidden="true">/</span>
+              <span>Courses</span>
+              <span aria-hidden="true">/</span>
+              <span id="dashboard-breadcrumb-current" class="text-light-primary font-bold">Computer MCQ Test Dashboard</span>
+            </nav>
+            <h1 id="dashboard-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              All Computer MCQ Tests <span class="text-light-primary">— Choose Your Set</span>
+            </h1>
+            <p id="dashboard-subtitle" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Select any full-length mock exam or topic-wise Computer MCQ test series • Bilingual (English &amp; Hindi)
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- Candidate Photo & Identity Card -->
+            <div class="card-3d-metric border border-accent-gold rounded-md px-3.5 py-2 flex items-center gap-gutter-sm">
+              <img referrerpolicy="no-referrer" src="/assets/images/candidate-avatar-ananya.jpg" alt="Candidate Photo — Ananya Sharma" class="w-12 h-12 rounded-md object-cover border-2 border-accent-gold shadow-sm shrink-0">
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface font-bold leading-tight">Ananya Sharma</span>
+                <span data-design-text-token="body-sm" class="font-mono text-body-sm text-light-on-surface-variant tabular-nums leading-tight">ID: RMV-2026-1042</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary leading-tight">Verified Candidate</span>
+              </div>
+            </div>
+
+            <a href="/results.html" class="btn-3d-navy inline-flex items-center gap-gutter-xs px-4 py-3 rounded-md text-light-on-primary font-label text-label-sm">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">analytics</span>
+              <span data-design-text-token="label-sm">My Results</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Primary Mode Switcher Tabs: Computer MCQ vs Govt. Exam Preparation Mock Test -->
+        <div class="max-w-7xl mx-auto px-page-margin mt-5 pt-4 border-t border-light-outline-variant/80">
+          <div role="tablist" aria-label="MCQ Dashboard Tracks" class="flex flex-wrap items-center gap-3">
+            <button id="tab-mode-computer" type="button" role="tab" aria-selected="true" data-mcq-mode="computer" class="mcq-mode-tab inline-flex items-center gap-2 px-5 py-2.5 rounded-md border-2 border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white font-label text-label-md shadow-md transition-all">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">computer</span>
+              <span>Computer MCQ Tests</span>
+              <span id="count-computer-tab" class="px-2 py-0.5 rounded-sm bg-white/20 text-white font-mono text-[11px] font-bold tabular-nums">0</span>
+            </button>
+            <button id="tab-mode-govt" type="button" role="tab" aria-selected="false" data-mcq-mode="govt-exam" class="mcq-mode-tab inline-flex items-center gap-2 px-5 py-2.5 rounded-md border-2 border-amber-300 bg-amber-50 text-orange-950 font-label text-label-md hover:bg-amber-100 transition-all">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">account_balance</span>
+              <span>Govt. Exam Preparation Mock Tests</span>
+              <span id="count-govt-tab" class="px-2 py-0.5 rounded-sm bg-orange-700 text-white font-mono text-[11px] font-bold tabular-nums">0</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Syllabus Topics & Search -->
+      <section class="py-gutter-md border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-sm">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div id="computer-syllabus-bar" class="flex flex-wrap items-center gap-gutter-xs" aria-label="Included Computer Syllabus Topics">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant mr-1">Every Test (30 MCQs • 15 Min) Covers Equally:</span>
+              <span class="px-3 py-1 rounded-sm bg-indigo-700 text-white border border-indigo-400 font-label text-label-sm shadow-sm">1. MS Office</span>
+              <span class="px-3 py-1 rounded-sm bg-orange-700 text-white border border-amber-400 font-label text-label-sm shadow-sm">2. Internet, HTML/DHTML</span>
+              <span class="px-3 py-1 rounded-sm bg-purple-700 text-white border border-purple-400 font-label text-label-sm shadow-sm">3. Windows &amp; Computer Fundamentals</span>
+              <span class="px-3 py-1 rounded-sm bg-emerald-700 text-white border border-emerald-400 font-label text-label-sm shadow-sm">4. Networking</span>
+            </div>
+
+            <div id="govt-exam-filter-bar" class="hidden flex flex-wrap items-center gap-2" role="group" aria-label="Filter Govt. Exam Mock Tests by Exam">
+              <button type="button" data-govt-exam="All" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white font-label text-label-sm shadow-sm transition-all">All Govt. Exams</button>
+              <button type="button" data-govt-exam="HSSC" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-indigo-300 bg-indigo-50 text-indigo-900 font-label text-label-sm hover:bg-indigo-100 transition-all">HSSC</button>
+              <button type="button" data-govt-exam="SSC" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-amber-300 bg-amber-50 text-orange-950 font-label text-label-sm hover:bg-amber-100 transition-all">SSC</button>
+              <button type="button" data-govt-exam="Railway" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-purple-300 bg-purple-50 text-purple-950 font-label text-label-sm hover:bg-purple-100 transition-all">Railway</button>
+              <button type="button" data-govt-exam="Banking" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-emerald-300 bg-emerald-50 text-emerald-950 font-label text-label-sm hover:bg-emerald-100 transition-all">Banking</button>
+              <button type="button" data-govt-exam="High Court" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-indigo-300 bg-sky-50 text-indigo-950 font-label text-label-sm hover:bg-sky-100 transition-all">High Court</button>
+              <button type="button" data-govt-exam="UPSC / State Govt" class="govt-exam-chip px-3.5 py-1.5 rounded-md border-2 border-amber-300 bg-orange-50 text-orange-950 font-label text-label-sm hover:bg-orange-100 transition-all">UPSC / State Govt</button>
+            </div>
+
+            <div class="relative w-full md:w-72 shrink-0">
+              <span class="material-symbols-outlined text-body-md text-light-on-surface-variant absolute left-3 top-1/2 -translate-y-1/2" aria-hidden="true">search</span>
+              <input id="mcq-search-input" type="search" placeholder="Search admin-uploaded MCQ tests..." class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest pl-9 pr-3 py-2 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </div>
+          </div>
+
+          <div id="govt-syllabus-strip" class="hidden flex flex-wrap items-center gap-gutter-xs pt-2 border-t border-light-outline-variant/60">
+            <span class="font-label text-label-sm text-light-on-surface-variant mr-1">Auto-Converted from Admin PDF, CSV, Excel, Word &amp; JPG:</span>
+            <span class="px-2.5 py-0.5 rounded-sm bg-indigo-700 text-white border border-indigo-400 font-label text-[12px]">GK &amp; Current Affairs</span>
+            <span class="px-2.5 py-0.5 rounded-sm bg-orange-700 text-white border border-amber-400 font-label text-[12px]">Reasoning &amp; Mental Ability</span>
+            <span class="px-2.5 py-0.5 rounded-sm bg-purple-700 text-white border border-purple-400 font-label text-[12px]">Quantitative Aptitude</span>
+            <span class="px-2.5 py-0.5 rounded-sm bg-emerald-700 text-white border border-emerald-400 font-label text-[12px]">English, Hindi &amp; General Science</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- All MCQ Test Cards Grid -->
+      <section class="py-gutter-xl">
+        <div id="mcq-grid" class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Populated dynamically with Admin-uploaded Computer MCQ Tests only -->
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-footer-parchment text-on-footer-parchment border-t-4 border-accent-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem" class="w-16 h-16 rounded-full object-cover border-2 border-accent-gold shadow-md shrink-0">
+              <div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-accent-gold leading-none">RM-Vidya</h3>
+                <p data-design-text-token="label-sm" class="font-devanagari text-label-sm text-on-footer-parchment mt-1">ज्ञान से नई उड़ान</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent-gold mb-1">Computer, Steno &amp; Typing Portal</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-footer-parchment">
+                  A leading comprehensive online platform for Computer &amp; shorthand learning, dictation, and typing, integrated with traditional wisdom for professional growth.
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-col gap-gutter-xs text-body-sm">
+              <p data-design-text-token="body-sm"><span class="font-bold">Address:</span> Sector 19, Panchkula-134113 (Hry.)</p>
+              <p data-design-text-token="body-sm" class="tabular-nums"><span class="font-bold">Phone:</span> +91 9992502807</p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment mb-gutter-sm">Feedback Form</h3>
+            <form id="feedback-form" class="flex flex-col gap-gutter-sm">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Name</span>
+                  <input type="text" required placeholder="Your full name" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">WhatsApp Number</span>
+                  <input type="tel" inputmode="numeric" required placeholder="WhatsApp number" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface">
+                </label>
+              </div>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Message</span>
+                <textarea rows="2" required placeholder="Share your feedback or question..." class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface"></textarea>
+              </label>
+              <div class="flex items-center gap-gutter-md">
+                <button type="submit" class="btn-3d-gold px-5 py-2 rounded-sm text-white font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Submit Feedback</span>
+                </button>
+                <span id="feedback-status" class="hidden font-body text-body-sm text-accent-gold font-bold" role="status">
+                  Thank you! Your feedback has been received.
+                </span>
+              </div>
+            </form>
+          </div>
+
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment">Social Media</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-sm">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">public</span>
+                <a href="https://www.facebook.com/rmvidya" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">@rm-vidya</a>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">play_circle</span>
+                <a href="https://www.youtube.com/@RM-Vidya" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">/RM-Vidya</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var grid = document.getElementById('mcq-grid');
+      var params = new URLSearchParams(window.location.search);
+      var isDemo = params.get('demo') === '1';
+      var activeMode = params.get('tab') === 'govt-exam' ? 'govt-exam' : 'computer';
+      var activeGovtExam = 'All';
+
+      var headingEl = document.getElementById('dashboard-heading');
+      var subtitleEl = document.getElementById('dashboard-subtitle');
+      var breadcrumbEl = document.getElementById('dashboard-breadcrumb-current');
+      var computerBar = document.getElementById('computer-syllabus-bar');
+      var govtFilterBar = document.getElementById('govt-exam-filter-bar');
+      var govtSyllabusStrip = document.getElementById('govt-syllabus-strip');
+      var searchInput = document.getElementById('mcq-search-input');
+      var tabComputerBtn = document.getElementById('tab-mode-computer');
+      var tabGovtBtn = document.getElementById('tab-mode-govt');
+      var countComputerEl = document.getElementById('count-computer-tab');
+      var countGovtEl = document.getElementById('count-govt-tab');
+
+      var computerTests = [];
+      var govtTests = [];
+      var govtLoadedFromServer = false;
+
+      var FORMAT_BADGE_LABELS = {
+        pdf: 'PDF Converted MCQ',
+        excel: 'Excel Converted MCQ',
+        csv: 'CSV Converted MCQ',
+        doc: 'Word Converted MCQ',
+        jpg: 'JPG Visual MCQ',
+        txt: 'Uploaded MCQ Set',
+        manual: 'Admin Created Set'
+      };
+
+      var CARD_THEMES = [
+        {
+          card: 'border-2 border-indigo-400 bg-gradient-to-br from-indigo-50 via-white to-sky-50',
+          header: 'bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700',
+          btn: 'bg-indigo-700 hover:bg-indigo-800 text-white',
+          text: 'text-indigo-950'
+        },
+        {
+          card: 'border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-white to-orange-50',
+          header: 'bg-gradient-to-r from-orange-700 via-amber-700 to-amber-600',
+          btn: 'bg-orange-700 hover:bg-orange-800 text-white',
+          text: 'text-orange-950'
+        },
+        {
+          card: 'border-2 border-purple-400 bg-gradient-to-br from-purple-50 via-white to-fuchsia-50',
+          header: 'bg-gradient-to-r from-purple-700 via-fuchsia-700 to-pink-700',
+          btn: 'bg-purple-700 hover:bg-purple-800 text-white',
+          text: 'text-purple-950'
+        },
+        {
+          card: 'border-2 border-emerald-400 bg-gradient-to-br from-emerald-50 via-white to-teal-50',
+          header: 'bg-gradient-to-r from-emerald-700 via-teal-700 to-cyan-700',
+          btn: 'bg-emerald-700 hover:bg-emerald-800 text-white',
+          text: 'text-emerald-950'
+        }
+      ];
+
+      var GOVT_CHIP_STYLES = {
+        All: {
+          active: 'border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white shadow-sm',
+          inactive: 'border-slate-300 bg-slate-50 text-slate-800 hover:bg-slate-100'
+        },
+        HSSC: {
+          active: 'border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white shadow-sm',
+          inactive: 'border-indigo-300 bg-indigo-50 text-indigo-900 hover:bg-indigo-100'
+        },
+        SSC: {
+          active: 'border-amber-400 bg-gradient-to-r from-orange-700 via-amber-700 to-amber-600 text-white shadow-sm',
+          inactive: 'border-amber-300 bg-amber-50 text-orange-950 hover:bg-amber-100'
+        },
+        Railway: {
+          active: 'border-purple-400 bg-gradient-to-r from-purple-700 via-fuchsia-700 to-pink-700 text-white shadow-sm',
+          inactive: 'border-purple-300 bg-purple-50 text-purple-950 hover:bg-purple-100'
+        },
+        Banking: {
+          active: 'border-emerald-400 bg-gradient-to-r from-emerald-700 via-teal-700 to-cyan-700 text-white shadow-sm',
+          inactive: 'border-emerald-300 bg-emerald-50 text-emerald-950 hover:bg-emerald-100'
+        },
+        'High Court': {
+          active: 'border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white shadow-sm',
+          inactive: 'border-indigo-300 bg-sky-50 text-indigo-950 hover:bg-sky-100'
+        },
+        'UPSC / State Govt': {
+          active: 'border-amber-400 bg-gradient-to-r from-orange-700 via-amber-700 to-amber-600 text-white shadow-sm',
+          inactive: 'border-amber-300 bg-orange-50 text-orange-950 hover:bg-orange-100'
+        }
+      };
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function isAdminUploadedMcqTest(t) {
+        if (!t || typeof t !== 'object') return false;
+        var id = String(t.id || '').trim();
+        var isLegacyBuiltIn = /^test-[1-9]$/i.test(id);
+        if (isLegacyBuiltIn && !t.isPdfGenerated && !t.isAdminUploaded) return false;
+        return Boolean(t.isPdfGenerated || t.isAdminUploaded);
+      }
+
+      function loadComputerTests() {
+        var list = [];
+        var seen = {};
+        try {
+          var rawCms = localStorage.getItem('rmvidya_cms_v1');
+          var cms = rawCms ? JSON.parse(rawCms) : null;
+          var rawBanks = localStorage.getItem('rmvidya_mcq_pdf_banks_v1');
+          var banks = rawBanks ? JSON.parse(rawBanks) : {};
+
+          if (cms && Array.isArray(cms.mcqTests)) {
+            cms.mcqTests.forEach(function (t) {
+              if (!isAdminUploadedMcqTest(t) || t.live === false) return;
+              var id = String(t.id || '').trim();
+              if (!id || seen[id]) return;
+              seen[id] = true;
+              list.push(t);
+            });
+          }
+
+          if (banks && typeof banks === 'object') {
+            Object.keys(banks).forEach(function (id) {
+              if (seen[id]) return;
+              var bank = banks[id];
+              if (!bank || !Array.isArray(bank.questions) || !bank.questions.length) return;
+              seen[id] = true;
+              list.push({
+                id: id,
+                title: bank.title || 'Admin Computer MCQ Test',
+                questions: bank.questions.length,
+                duration: bank.duration || 15,
+                sourceFormat: bank.sourceFormat || 'pdf',
+                sourcePdf: bank.sourcePdf || '',
+                topicCounts: bank.topicCounts || null,
+                isAdminUploaded: true,
+                live: true
+              });
+            });
+          }
+        } catch (_) {}
+        computerTests = list;
+        if (countComputerEl) countComputerEl.textContent = String(computerTests.length);
+      }
+
+      function loadGovtTestsFromLocal() {
+        var list = [];
+        try {
+          var raw = localStorage.getItem('rmvidya_govt_mcq_banks_v1');
+          var map = raw ? JSON.parse(raw) : {};
+          if (map && typeof map === 'object') {
+            Object.keys(map).forEach(function (id) {
+              var t = map[id];
+              if (!t || t.live === false || !Array.isArray(t.questions) || !t.questions.length) return;
+              list.push({
+                id: id,
+                title: t.title || 'Govt. Exam Mock Test',
+                examCategory: t.examCategory || 'All Govt. Exams',
+                questions: t.questions.length,
+                duration: t.duration || 30,
+                sourceFormat: t.sourceFormat || 'pdf',
+                sourcePdf: t.sourcePdf || '',
+                topicCounts: t.topicCounts || null,
+                live: true
+              });
+            });
+          }
+        } catch (_) {}
+        return list;
+      }
+
+      function mergeGovtTests(serverList, localList) {
+        var merged = [];
+        var seen = {};
+        (serverList || []).forEach(function (t) {
+          if (!t || !t.id || t.live === false) return;
+          seen[t.id] = true;
+          merged.push({
+            id: t.id,
+            title: t.title || 'Govt. Exam Mock Test',
+            examCategory: t.examCategory || 'All Govt. Exams',
+            questions: Array.isArray(t.questions) ? t.questions.length : Number(t.questions || 30),
+            duration: Number(t.duration || 30),
+            sourceFormat: t.sourceFormat || 'pdf',
+            sourcePdf: t.sourcePdf || '',
+            topicCounts: t.topicCounts || null,
+            live: true
+          });
+        });
+        (localList || []).forEach(function (t) {
+          if (!t || !t.id || seen[t.id]) return;
+          seen[t.id] = true;
+          merged.push(t);
+        });
+        return merged;
+      }
+
+      function fetchGovtTests() {
+        var localList = loadGovtTestsFromLocal();
+        govtTests = localList;
+        if (countGovtEl) countGovtEl.textContent = String(govtTests.length);
+        if (activeMode === 'govt-exam') renderGrid();
+
+        fetch('/api/govt-mock-tests?live=1', { headers: { Accept: 'application/json' } })
+          .then(function (res) {
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            return res.json();
+          })
+          .then(function (data) {
+            govtLoadedFromServer = true;
+            var serverTests = (data && Array.isArray(data.tests)) ? data.tests : [];
+            govtTests = mergeGovtTests(serverTests, localList);
+            if (countGovtEl) countGovtEl.textContent = String(govtTests.length);
+            if (activeMode === 'govt-exam') renderGrid();
+          })
+          .catch(function () {
+            govtLoadedFromServer = true;
+            if (activeMode === 'govt-exam') renderGrid();
+          });
+      }
+
+      function syncTabChrome() {
+        var isGovt = activeMode === 'govt-exam';
+        if (tabComputerBtn && tabGovtBtn) {
+          tabComputerBtn.setAttribute('aria-selected', String(!isGovt));
+          tabGovtBtn.setAttribute('aria-selected', String(isGovt));
+          tabComputerBtn.className = 'mcq-mode-tab inline-flex items-center gap-2 px-5 py-2.5 rounded-md border-2 font-label text-label-md transition-all ' +
+            (!isGovt
+              ? 'border-indigo-400 bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white shadow-md'
+              : 'border-indigo-300 bg-indigo-50 text-indigo-900 hover:bg-indigo-100');
+          tabGovtBtn.className = 'mcq-mode-tab inline-flex items-center gap-2 px-5 py-2.5 rounded-md border-2 font-label text-label-md transition-all ' +
+            (isGovt
+              ? 'border-amber-400 bg-gradient-to-r from-orange-700 via-amber-700 to-amber-600 text-white shadow-md'
+              : 'border-amber-300 bg-amber-50 text-orange-950 hover:bg-amber-100');
+          if (countComputerEl) {
+            countComputerEl.className = 'px-2 py-0.5 rounded-sm font-mono text-[11px] font-bold tabular-nums ' +
+              (!isGovt ? 'bg-white/20 text-white' : 'bg-indigo-700 text-white');
+          }
+          if (countGovtEl) {
+            countGovtEl.className = 'px-2 py-0.5 rounded-sm font-mono text-[11px] font-bold tabular-nums ' +
+              (isGovt ? 'bg-white/20 text-white' : 'bg-orange-700 text-white');
+          }
+        }
+
+        if (computerBar) computerBar.classList.toggle('hidden', isGovt);
+        if (govtFilterBar) govtFilterBar.classList.toggle('hidden', !isGovt);
+        if (govtSyllabusStrip) govtSyllabusStrip.classList.toggle('hidden', !isGovt);
+
+        if (breadcrumbEl) {
+          breadcrumbEl.textContent = isGovt ? 'Govt. Exam Preparation Mock Tests' : 'Computer MCQ Test Dashboard';
+        }
+        if (headingEl) {
+          headingEl.innerHTML = isGovt
+            ? 'Govt. Exam Preparation Mock Tests <span class="text-light-primary">— Live CBT Sets</span>'
+            : 'All Computer MCQ Tests <span class="text-light-primary">— Choose Your Set</span>';
+        }
+        if (subtitleEl) {
+          subtitleEl.textContent = isGovt
+            ? 'HSSC, SSC, Railway, Banking, High Court & UPSC mock tests auto-converted from Admin PDF, CSV, Excel, Word & JPG files • Bilingual (English & Hindi)'
+            : 'Select any full-length mock exam or topic-wise Computer MCQ test series • Bilingual (English & Hindi)';
+        }
+        if (searchInput) {
+          searchInput.placeholder = isGovt
+            ? 'Search HSSC, SSC, Railway, Banking mock tests...'
+            : 'Search admin-uploaded Computer MCQ tests...';
+        }
+        document.title = isGovt
+          ? 'RM-Vidya — Govt. Exam Preparation Mock Test Dashboard'
+          : 'RM-Vidya — Computer MCQ Test Dashboard';
+      }
+
+      function syncGovtChips() {
+        document.querySelectorAll('.govt-exam-chip').forEach(function (btn) {
+          var key = btn.dataset.govtExam || 'All';
+          var isActive = key === activeGovtExam;
+          var style = GOVT_CHIP_STYLES[key] || GOVT_CHIP_STYLES.All;
+          btn.className = 'govt-exam-chip px-3.5 py-1.5 rounded-md border-2 font-label text-label-sm transition-all ' + (isActive ? style.active : style.inactive);
+        });
+      }
+
+      function renderGrid() {
+        if (!grid) return;
+        grid.innerHTML = '';
+        var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+
+        if (activeMode === 'govt-exam') {
+          var filteredGovt = govtTests.filter(function (t) {
+            var examMatch = activeGovtExam === 'All' ||
+              String(t.examCategory || '').toLowerCase().indexOf(activeGovtExam.toLowerCase()) !== -1 ||
+              String(t.title || '').toLowerCase().indexOf(activeGovtExam.toLowerCase()) !== -1;
+            var haystack = ((t.title || '') + ' ' + (t.examCategory || '') + ' ' + (t.sourcePdf || '') + ' ' + (t.sourceFormat || '')).toLowerCase();
+            var textMatch = !q || haystack.indexOf(q) !== -1;
+            return examMatch && textMatch;
+          });
+
+          if (filteredGovt.length === 0) {
+            var emptyGovt = document.createElement('div');
+            emptyGovt.className = 'col-span-full card-3d-metric border-2 border-dashed border-amber-400 bg-gradient-to-br from-amber-50 via-white to-orange-50 rounded-lg p-8 text-center flex flex-col items-center gap-gutter-sm';
+            emptyGovt.innerHTML =
+              '<span class="material-symbols-outlined text-headline-lg text-orange-700" aria-hidden="true">account_balance</span>' +
+              '<h2 class="font-headline text-headline-md text-light-on-surface">' +
+                (govtTests.length === 0 && !govtLoadedFromServer
+                  ? 'Loading Govt. Exam Mock Tests...'
+                  : (govtTests.length === 0 ? 'No Govt. Exam Mock Tests Uploaded Yet' : 'No Matching Govt. Exam Mock Tests Found')) +
+              '</h2>' +
+              '<p class="font-body text-body-md text-light-on-surface-variant max-w-xl">' +
+                (govtTests.length === 0
+                  ? 'Upload any PDF, CSV, Excel, Word (.doc/.docx), or JPG file from the RM-Vidya Admin Control Panel (Govt. Exam Mock Test tab) to automatically convert it into interactive timed MCQs here.'
+                  : 'Try clearing the search box or choosing "All Govt. Exams" to view all published mock tests.') +
+              '</p>' +
+              '<div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-2">' +
+                '<a href="/admin.html?tab=govt-mcq" class="px-5 py-2.5 rounded-md bg-orange-700 hover:bg-orange-800 text-white font-label text-label-sm inline-flex items-center gap-1.5 shadow-sm">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">upload_file</span>' +
+                  '<span>Upload from Admin Panel</span>' +
+                '</a>' +
+                '<a href="/competitive-exams.html" class="px-5 py-2.5 rounded-md border border-light-outline bg-light-surface-container-lowest text-light-on-surface font-label text-label-sm hover:border-light-primary">Competitive Exams Hub</a>' +
+              '</div>';
+            grid.appendChild(emptyGovt);
+            return;
+          }
+
+          filteredGovt.forEach(function (t, idx) {
+            var theme = CARD_THEMES[idx % CARD_THEMES.length];
+            var fmtKey = String(t.sourceFormat || 'pdf').toLowerCase();
+            var fmtBadge = FORMAT_BADGE_LABELS[fmtKey] || 'Admin Uploaded MCQ';
+            var topicSummary = t.topicCounts
+              ? Object.keys(t.topicCounts).map(function (k) { return k + ' (' + t.topicCounts[k] + ')'; }).join(', ')
+              : 'Govt. Exam Preparation Mock Test covering GK, Reasoning, Maths, English/Hindi & General Science.';
+            var href = '/mcq-test.html?category=govt-exam&set=' + encodeURIComponent(t.id) + '&demo=1';
+            var article = document.createElement('article');
+            article.className = 'mcq-card rounded-lg overflow-hidden shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 ' + theme.card;
+            article.innerHTML =
+              '<div class="' + theme.header + ' text-white px-5 py-4 flex flex-col gap-1.5">' +
+                '<div class="flex flex-wrap items-center justify-between gap-2">' +
+                  '<span class="px-2.5 py-0.5 rounded-sm bg-white/15 border border-white/30 text-white font-label text-[11px] font-bold">' + escapeHtml(t.examCategory || 'All Govt. Exams') + '</span>' +
+                  '<span class="px-2.5 py-0.5 rounded-sm bg-black/20 text-white font-label text-[11px] font-bold">' + escapeHtml(fmtBadge) + '</span>' +
+                '</div>' +
+                '<h2 class="font-headline text-title-lg text-white mt-1 leading-snug">' + escapeHtml(t.title) + '</h2>' +
+              '</div>' +
+              '<div class="p-5 flex-1 flex flex-col justify-between gap-gutter-md">' +
+                '<p class="font-body text-body-sm ' + theme.text + '">' + escapeHtml(topicSummary) + '</p>' +
+                '<div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-black/10">' +
+                  '<div class="flex items-center justify-between text-label-sm font-mono text-light-on-surface-variant tabular-nums">' +
+                    '<span>' + (t.questions || 30) + ' Questions</span>' +
+                    '<span>' + (t.duration || 30) + ' Minutes</span>' +
+                    '<span>' + (fmtKey === 'jpg' ? 'Visual Sheet' : 'Live CBT') + '</span>' +
+                  '</div>' +
+                  '<a href="' + href + '" class="' + theme.btn + ' w-full py-2.5 px-4 rounded-md font-label text-label-sm inline-flex items-center justify-center gap-gutter-xs shadow-sm transition-colors">' +
+                    '<span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>' +
+                    '<span>Start Mock Test</span>' +
+                  '</a>' +
+                '</div>' +
+              '</div>';
+            grid.appendChild(article);
+          });
+          return;
+        }
+
+        // Computer MCQ Mode
+        var filteredComp = computerTests.filter(function (t) {
+          var haystack = ((t.title || '') + ' ' + (t.sourcePdf || '') + ' ' + (t.sourceFormat || '') + ' ms office internet html windows networking').toLowerCase();
+          return !q || haystack.indexOf(q) !== -1;
+        });
+
+        if (filteredComp.length === 0) {
+          var emptyBox = document.createElement('div');
+          emptyBox.className = 'col-span-full card-3d-metric border-2 border-dashed border-accent-gold rounded-lg p-8 text-center flex flex-col items-center gap-gutter-sm';
+          emptyBox.innerHTML =
+            '<span class="material-symbols-outlined text-headline-lg text-light-primary" aria-hidden="true">upload_file</span>' +
+            '<h2 class="font-headline text-headline-md text-light-on-surface">' +
+              (computerTests.length === 0 ? 'No Computer MCQ Tests Uploaded Yet' : 'No Matching Computer MCQ Tests Found') +
+            '</h2>' +
+            '<p class="font-body text-body-md text-light-on-surface-variant max-w-xl">Only official Computer MCQ tests uploaded by the RM-Vidya Admin (PDF, Excel, CSV, DOC, or JPG) are published here. Please check back once your instructor uploads a new test set.</p>' +
+            '<div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-2">' +
+              '<a href="/admin-login.html" class="btn-3d-navy px-5 py-2.5 rounded-md text-light-on-primary font-label text-label-sm inline-flex items-center gap-1.5">' +
+                '<span class="material-symbols-outlined text-body-md" aria-hidden="true">admin_panel_settings</span>' +
+                '<span>Admin Upload Panel</span>' +
+              '</a>' +
+              '<a href="/mcq-dashboard.html?tab=govt-exam" class="px-5 py-2.5 rounded-md bg-orange-700 hover:bg-orange-800 text-white font-label text-label-sm">View Govt. Exam Mock Tests</a>' +
+            '</div>';
+          grid.appendChild(emptyBox);
+          return;
+        }
+
+        filteredComp.forEach(function (t, idx) {
+          var theme = CARD_THEMES[idx % CARD_THEMES.length];
+          var fmtKey = String(t.sourceFormat || 'pdf').toLowerCase();
+          var fmtBadge = FORMAT_BADGE_LABELS[fmtKey] || 'Admin Uploaded Set';
+          var topicSummary = t.topicCounts
+            ? Object.keys(t.topicCounts).map(function (k) { return k + ' (' + t.topicCounts[k] + ')'; }).join(', ')
+            : 'Admin-uploaded Computer MCQ test covering MS Office, Internet/HTML, Windows & Fundamentals, and Networking.';
+          var href = '/mcq-test.html?set=' + encodeURIComponent(t.id) + (isDemo ? '&demo=1' : '');
+          var article = document.createElement('article');
+          article.className = 'mcq-card rounded-lg overflow-hidden shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5 ' + theme.card;
+          article.innerHTML =
+            '<div class="' + theme.header + ' text-white px-5 py-4 flex flex-col gap-1.5">' +
+              '<div class="flex items-center justify-between gap-gutter-xs">' +
+                '<span class="px-2.5 py-0.5 rounded-sm bg-white/15 border border-white/30 text-white font-label text-[11px] font-bold">' + escapeHtml(fmtBadge) + '</span>' +
+                '<span class="px-2.5 py-0.5 rounded-sm bg-black/20 text-white font-label text-[11px] font-bold">' + (fmtKey === 'jpg' ? 'Visual MCQ' : 'Admin Live') + '</span>' +
+              '</div>' +
+              '<h2 class="font-headline text-title-lg text-white mt-1 leading-snug">' + escapeHtml(t.title) + '</h2>' +
+            '</div>' +
+            '<div class="p-5 flex-1 flex flex-col justify-between gap-gutter-md">' +
+              '<p class="font-body text-body-sm ' + theme.text + '">' + escapeHtml(topicSummary) + '</p>' +
+              '<div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-black/10">' +
+                '<div class="flex items-center justify-between text-label-sm font-mono text-light-on-surface-variant tabular-nums">' +
+                  '<span>' + (t.questions || 30) + ' Questions</span>' +
+                  '<span>' + (t.duration || 15) + ' Minutes</span>' +
+                  '<span>' + (fmtKey === 'jpg' ? 'Image Sheet' : 'Admin Uploaded') + '</span>' +
+                '</div>' +
+                '<a href="' + href + '" class="' + theme.btn + ' w-full py-2.5 px-4 rounded-md font-label text-label-sm inline-flex items-center justify-center gap-gutter-xs shadow-sm transition-colors">' +
+                  '<span class="material-symbols-outlined text-body-md" aria-hidden="true">play_arrow</span>' +
+                  '<span>Start ' + escapeHtml(t.title) + '</span>' +
+                '</a>' +
+              '</div>' +
+            '</div>';
+          grid.appendChild(article);
+        });
+      }
+
+      document.querySelectorAll('.mcq-mode-tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var nextMode = btn.dataset.mcqMode === 'govt-exam' ? 'govt-exam' : 'computer';
+          activeMode = nextMode;
+          try {
+            var nextUrl = new URL(window.location.href);
+            if (nextMode === 'govt-exam') {
+              nextUrl.searchParams.set('tab', 'govt-exam');
+            } else {
+              nextUrl.searchParams.delete('tab');
+            }
+            window.history.replaceState({}, '', nextUrl.pathname + nextUrl.search);
+          } catch (_) {}
+          syncTabChrome();
+          renderGrid();
+        });
+      });
+
+      document.querySelectorAll('.govt-exam-chip').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeGovtExam = btn.dataset.govtExam || 'All';
+          syncGovtChips();
+          renderGrid();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', renderGrid);
+      }
+
+      loadComputerTests();
+      syncTabChrome();
+      syncGovtChips();
+      renderGrid();
+      fetchGovtTests();
+    })();
+  </script>
+
+
+</body></html>

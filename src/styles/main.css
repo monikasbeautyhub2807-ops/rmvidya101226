@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Lato', sans-serif;
+}
+
+.font-gurmukhi {
+  font-family: 'Noto Sans Gurmukhi', 'Lato', sans-serif;
+}
+
+/* Signature Top-Corner RM-Vidya Brand Nameplate */
+.rmvidya-brand-lockup {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.rmvidya-brand-lockup:hover {
+  transform: translateY(-1px);
+}
+.rmvidya-emblem-ring {
+  box-shadow:
+    0 0 0 2px #E8B647,
+    0 0 0 4px rgba(27, 59, 75, 0.14),
+    0 6px 14px -3px rgba(27, 59, 75, 0.32);
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms ease;
+}
+.rmvidya-brand-lockup:hover .rmvidya-emblem-ring {
+  transform: scale(1.03);
+  box-shadow:
+    0 0 0 2px #F1C962,
+    0 0 0 5px rgba(232, 182, 71, 0.28),
+    0 10px 18px -4px rgba(27, 59, 75, 0.36);
+}
+.rmvidya-brand-wordmark {
+  position: relative;
+  display: inline-flex;
+  align-items: baseline;
+  letter-spacing: -0.02em;
+  padding-bottom: 4px;
+  line-height: 1;
+}
+.rmvidya-brand-wordmark::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2.5px;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #B8881C 0%, #F1C962 45%, #C75624 75%, rgba(232, 182, 71, 0.2) 100%);
+}
+.rmvidya-brand-rm {
+  background: linear-gradient(170deg, #B92B1C 0%, #991B1B 48%, #6E1111 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.85)) drop-shadow(0 2px 3px rgba(153, 27, 27, 0.22));
+}
+.rmvidya-brand-dash {
+  color: #C9921A;
+  margin: 0 1px;
+  font-weight: 700;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+.rmvidya-brand-vidya {
+  background: linear-gradient(170deg, #255D78 0%, #163E52 52%, #0C2533 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(255, 255, 255, 0.85)) drop-shadow(0 2px 3px rgba(22, 62, 82, 0.22));
+}
+.rmvidya-brand-motto {
+  letter-spacing: 0.015em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rmvidya-brand-lockup,
+  .rmvidya-emblem-ring {
+    transition: none;
+  }
+  .rmvidya-brand-lockup:hover,
+  .rmvidya-brand-lockup:hover .rmvidya-emblem-ring {
+    transform: none;
+  }
+}
+
+/* 5D Multi-Layered Tactile Crosshatch & Ambient Glow Texture */
+.surface-3d-texture {
+  background-image:
+    radial-gradient(ellipse at 20% 20%, rgba(232, 182, 71, 0.14) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 75%, rgba(27, 59, 75, 0.08) 0%, transparent 55%),
+    repeating-linear-gradient(45deg, rgba(27, 59, 75, 0.025) 0px, rgba(27, 59, 75, 0.025) 1px, transparent 1px, transparent 14px),
+    repeating-linear-gradient(-45deg, rgba(200, 90, 40, 0.025) 0px, rgba(200, 90, 40, 0.025) 1px, transparent 1px, transparent 14px);
+}
+
+/* 5D Volumetric Slate-Teal Push Button */
+.btn-3d-navy {
+  background: linear-gradient(175deg, #356B85 0%, #224B5E 48%, #153240 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.32),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+    0 6px 0 #0A1B24,
+    0 12px 20px -4px rgba(10, 27, 36, 0.48),
+    0 20px 32px -8px rgba(27, 59, 75, 0.28);
+  transform: translateY(0);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.btn-3d-navy:hover {
+  background: linear-gradient(175deg, #3D7A96 0%, #28576D 48%, #193B4B 100%);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+    0 8px 0 #0A1B24,
+    0 16px 26px -4px rgba(10, 27, 36, 0.52),
+    0 26px 38px -8px rgba(27, 59, 75, 0.32);
+}
+.btn-3d-navy:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 2px 2px rgba(0, 0, 0, 0.25),
+    0 2px 0 #0A1B24,
+    0 5px 10px -2px rgba(10, 27, 36, 0.45);
+}
+
+/* 5D Volumetric Copper-Amber Push Button */
+.btn-3d-gold {
+  background: linear-gradient(175deg, #C75624 0%, #AE4618 50%, #8E360E 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.42);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.4),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.24),
+    0 6px 0 #5E2106,
+    0 12px 20px -4px rgba(94, 33, 6, 0.45),
+    0 20px 30px -8px rgba(174, 70, 24, 0.3);
+  transform: translateY(0);
+  transition: transform 150ms ease-out, box-shadow 150ms ease-out;
+}
+.btn-3d-gold:hover {
+  background: linear-gradient(175deg, #D4622E 0%, #B84D1D 50%, #983B12 100%);
+  transform: translateY(-2px);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.48),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.24),
+    0 8px 0 #5E2106,
+    0 16px 26px -4px rgba(94, 33, 6, 0.5),
+    0 26px 36px -8px rgba(174, 70, 24, 0.35);
+}
+.btn-3d-gold:active {
+  transform: translateY(4px);
+  box-shadow:
+    inset 0 2px 2px rgba(0, 0, 0, 0.22),
+    0 2px 0 #5E2106,
+    0 5px 10px -2px rgba(94, 33, 6, 0.42);
+}
+
+/* 5D Multi-Plane Floating Metric Card */
+.card-3d-metric {
+  background: linear-gradient(165deg, #FFFFFF 0%, #FAF8F4 55%, #EFECE5 100%);
+  box-shadow:
+    inset 0 2px 0 #FFFFFF,
+    inset 0 -2px 4px rgba(27, 59, 75, 0.06),
+    0 7px 0 #D2CCC0,
+    0 16px 28px -6px rgba(27, 59, 75, 0.16),
+    0 26px 42px -12px rgba(200, 90, 40, 0.12);
+}
+
+/* 5D Deep Forest Pine Course Card with Metallic Gold Rim */
+.card-3d-course {
+  background: linear-gradient(155deg, #287A5D 0%, #174A38 52%, #0C2B20 100%);
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.3),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.32),
+    0 8px 0 #061A13,
+    0 18px 32px -6px rgba(6, 26, 19, 0.48),
+    0 28px 46px -10px rgba(23, 74, 56, 0.35);
+}
+
+/* 5D Deeply Recessed Input */
+.input-3d-recessed {
+  box-shadow:
+    inset 0 3px 6px rgba(14, 33, 43, 0.24),
+    inset 0 1px 2px rgba(0, 0, 0, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.22);
+}
+
+/* 5D Volumetric Framed Media */
+.frame-3d-gold {
+  box-shadow:
+    0 6px 0 #B8881C,
+    0 16px 30px -6px rgba(14, 33, 43, 0.38),
+    0 28px 48px -12px rgba(232, 182, 71, 0.25);
+}
+
+/* Responsive safeguards for mobile and tablet viewports */
+@media (max-width: 639px) {
+  .text-display-lg {
+    font-size: 30px !important;
+    line-height: 38px !important;
+    letter-spacing: -0.25px !important;
+  }
+
+  .text-headline-lg {
+    font-size: 24px !important;
+    line-height: 32px !important;
+  }
+
+  #google_translate_element > div[role="menu"],
+  #google_translate_element > div.absolute {
+    left: 0;
+    right: auto;
+    max-width: calc(100vw - 2rem);
+  }
+}
+
+.responsive-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}

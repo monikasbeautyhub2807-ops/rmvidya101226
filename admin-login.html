@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM-Vidya — Admin Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <meta name="description" content="RM-Vidya Administrator sign-in portal for test management and website CMS administration." />
+  <meta property="og:title" content="RM-Vidya — Admin Login" />
+  <meta property="og:description" content="RM-Vidya Administrator sign-in portal for test management and website CMS administration." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="/src/scripts/site-common.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-gutter-lg">
+        <a href="/index.html" class="rmvidya-brand-lockup flex items-center gap-2.5 sm:gap-gutter-sm shrink-0">
+          <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem Logo" class="rmvidya-emblem-ring w-14 h-14 sm:w-20 sm:h-20 rounded-full object-cover shrink-0">
+          <div class="flex flex-col">
+            <span data-design-text-token="display-sm" class="rmvidya-brand-wordmark font-headline text-2xl sm:text-4xl lg:text-[44px] font-bold whitespace-nowrap"><span class="rmvidya-brand-rm">RM</span><span class="rmvidya-brand-dash">-</span><span class="rmvidya-brand-vidya">Vidya</span></span>
+            <span data-design-text-token="label-sm" class="rmvidya-brand-motto font-devanagari text-label-sm font-bold text-light-tertiary mt-1">ज्ञान से नई उड़ान</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Admin &amp; Test Content Management</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-gutter-md shrink-0">
+          <a href="/login.html" class="font-label text-label-sm text-light-primary hover:underline inline-flex items-center gap-1 sm:gap-gutter-xs">
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline">Back to Candidate Login</span>
+            <span class="sm:hidden">Login</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Centered Admin Login Card -->
+    <main class="flex-1 bg-light-surface surface-3d-texture py-8 sm:py-section">
+      <div class="max-w-md mx-auto px-4 sm:px-page-margin">
+        <div class="card-3d-metric border-2 border-accent-gold rounded-lg p-5 sm:p-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex items-center gap-gutter-xs text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Authorized Faculty Access</span>
+            </div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Admin Login
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Sign in to upload &amp; manage Computer MCQ, Typing, and Stenography test data.
+            </p>
+          </div>
+
+          <form id="admin-login-form" class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Admin User ID</span>
+              <input id="admin-login-id" type="text" required placeholder="RMADMIN2026" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-mono text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </label>
+
+            <label class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Admin Password</span>
+                <button id="toggle-admin-reset-btn" type="button" class="font-label text-label-sm text-light-primary hover:underline">Change ID / Password?</button>
+              </div>
+              <input id="admin-login-pass" type="password" required placeholder="Enter admin password" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+            </label>
+
+            <div class="rounded-sm bg-light-surface-container-low border border-light-outline-variant px-3 py-2 flex flex-wrap items-center justify-between gap-1 text-body-sm font-mono text-light-on-surface-variant">
+              <span>Default ID: <strong class="text-light-on-surface">RMADMIN2026</strong></span>
+              <span>Pass: <strong class="text-light-on-surface">RmVidya@999</strong></span>
+            </div>
+
+            <div id="admin-login-error" class="hidden rounded-md bg-light-error-container text-light-on-error-container px-3.5 py-2.5 font-body text-body-sm" role="alert"></div>
+
+            <button type="submit" class="btn-3d-gold w-full py-3 rounded-md text-white font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">upload_file</span>
+              <span data-design-text-token="label-lg">Sign In &amp; Open Admin Portal</span>
+            </button>
+          </form>
+
+          <!-- Change Admin ID & Password via Mobile Number or Email ID -->
+          <div id="admin-reset-panel" class="hidden border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-title-md text-light-on-surface flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">verified_user</span>
+                <span>Change Admin ID &amp; Password</span>
+              </h2>
+              <button id="close-admin-reset-btn" type="button" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary">Close</button>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Verify with your registered Mobile Number or Email ID to set a new Admin User ID and Password anytime.
+            </p>
+
+            <div class="grid grid-cols-2 gap-gutter-xs" role="group" aria-label="Verification Channel">
+              <button type="button" id="verify-via-mobile-btn" class="px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">Mobile Number</button>
+              <button type="button" id="verify-via-email-btn" class="px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm">Email ID</button>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-gutter-xs">
+              <input id="reset-contact-input" type="text" value="+91 9992502807" placeholder="Enter registered mobile or email" class="input-3d-recessed flex-1 rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm text-light-on-surface">
+              <button id="send-admin-otp-btn" type="button" class="btn-3d-navy px-3.5 py-2 rounded-sm text-light-on-primary font-label text-label-sm shrink-0">Send OTP</button>
+            </div>
+
+            <div id="admin-otp-status" class="hidden rounded-sm bg-light-tertiary-container text-light-on-tertiary-container px-3 py-2 font-body text-body-sm" role="status"></div>
+
+            <form id="admin-reset-form" class="flex flex-col gap-gutter-sm">
+              <input id="reset-otp-input" type="text" inputmode="numeric" maxlength="6" required placeholder="Enter 6-digit OTP" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm text-light-on-surface">
+              <input id="reset-new-id" type="text" required placeholder="New Admin User ID" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm text-light-on-surface">
+              <input id="reset-new-pass" type="password" required placeholder="New Admin Password" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-body text-body-sm text-light-on-surface">
+              <button type="submit" class="btn-3d-gold w-full py-2.5 rounded-sm text-white font-label text-label-sm">Verify &amp; Update Admin ID &amp; Password</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-footer-parchment text-on-footer-parchment border-t-4 border-accent-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-footer-parchment">RM-Vidya • Sector 19, Panchkula-134113 (Hry.) • +91 9992502807</p>
+        <a href="/admin.html" class="font-label text-label-sm underline hover:text-accent-gold"><span data-design-text-token="label-sm">Go to Upload Portal</span></a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const DEFAULT_AUTH = {
+        userId: 'RMADMIN2026',
+        password: 'RmVidya@999',
+        mobile: '+91 9992502807',
+        email: 'admin@rmvidya.in'
+      };
+
+      function getAuth() {
+        try {
+          const raw = localStorage.getItem('rmvidya_admin_auth');
+          return raw ? Object.assign({}, DEFAULT_AUTH, JSON.parse(raw)) : DEFAULT_AUTH;
+        } catch (e) {
+          return DEFAULT_AUTH;
+        }
+      }
+
+      const form = document.getElementById('admin-login-form');
+      const idInput = document.getElementById('admin-login-id');
+      const passInput = document.getElementById('admin-login-pass');
+      const errEl = document.getElementById('admin-login-error');
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (errEl) errEl.classList.add('hidden');
+          const auth = getAuth();
+          const enteredId = (idInput ? idInput.value : '').trim();
+          const enteredPass = passInput ? passInput.value : '';
+
+          if (enteredId !== auth.userId || enteredPass !== auth.password) {
+            if (errEl) {
+              errEl.textContent = 'Invalid Admin User ID or Password. You can reset it anytime using Mobile Number or Email ID below.';
+              errEl.classList.remove('hidden');
+            }
+            return;
+          }
+          window.location.href = '/admin.html';
+        });
+      }
+
+      const resetPanel = document.getElementById('admin-reset-panel');
+      const toggleBtn = document.getElementById('toggle-admin-reset-btn');
+      const closeBtn = document.getElementById('close-admin-reset-btn');
+      const viaMobileBtn = document.getElementById('verify-via-mobile-btn');
+      const viaEmailBtn = document.getElementById('verify-via-email-btn');
+      const contactInput = document.getElementById('reset-contact-input');
+      const sendOtpBtn = document.getElementById('send-admin-otp-btn');
+      const otpStatus = document.getElementById('admin-otp-status');
+      const resetForm = document.getElementById('admin-reset-form');
+
+      let verifyChannel = 'mobile';
+      let generatedOtp = '482910';
+
+      if (toggleBtn && resetPanel) {
+        toggleBtn.addEventListener('click', function () {
+          resetPanel.classList.toggle('hidden');
+        });
+      }
+      if (closeBtn && resetPanel) {
+        closeBtn.addEventListener('click', function () {
+          resetPanel.classList.add('hidden');
+        });
+      }
+
+      function setChannel(ch) {
+        verifyChannel = ch;
+        const auth = getAuth();
+        if (viaMobileBtn && viaEmailBtn) {
+          if (ch === 'mobile') {
+            viaMobileBtn.className = 'px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm';
+            viaEmailBtn.className = 'px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm';
+            if (contactInput) { contactInput.value = auth.mobile; contactInput.placeholder = 'Enter registered mobile number'; }
+          } else {
+            viaEmailBtn.className = 'px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm';
+            viaMobileBtn.className = 'px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm';
+            if (contactInput) { contactInput.value = auth.email; contactInput.placeholder = 'Enter registered email ID'; }
+          }
+        }
+      }
+
+      if (viaMobileBtn) viaMobileBtn.addEventListener('click', function () { setChannel('mobile'); });
+      if (viaEmailBtn) viaEmailBtn.addEventListener('click', function () { setChannel('email'); });
+
+      if (sendOtpBtn && otpStatus && contactInput) {
+        sendOtpBtn.addEventListener('click', function () {
+          const auth = getAuth();
+          const val = contactInput.value.trim();
+          const norm = function (s) { return s.replace(/\s+/g, '').toLowerCase(); };
+          const expected = verifyChannel === 'mobile' ? auth.mobile : auth.email;
+
+          if (norm(val) !== norm(expected)) {
+            otpStatus.className = 'rounded-sm bg-light-error-container text-light-on-error-container px-3 py-2 font-body text-body-sm';
+            otpStatus.textContent = 'Entered ' + verifyChannel + ' does not match registered admin ' + verifyChannel + ' (' + expected + ').';
+            otpStatus.classList.remove('hidden');
+            return;
+          }
+
+          generatedOtp = String(Math.floor(100000 + Math.random() * 900000));
+          otpStatus.className = 'rounded-sm bg-light-tertiary-container text-light-on-tertiary-container px-3 py-2 font-body text-body-sm';
+          otpStatus.textContent = 'OTP sent to ' + val + ' (Verification OTP: ' + generatedOtp + ')';
+          otpStatus.classList.remove('hidden');
+        });
+      }
+
+      if (resetForm) {
+        resetForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const otpEl = document.getElementById('reset-otp-input');
+          const newIdEl = document.getElementById('reset-new-id');
+          const newPassEl = document.getElementById('reset-new-pass');
+
+          if (!otpEl || otpEl.value.trim() !== generatedOtp) {
+            if (otpStatus) {
+              otpStatus.className = 'rounded-sm bg-light-error-container text-light-on-error-container px-3 py-2 font-body text-body-sm';
+              otpStatus.textContent = 'Invalid OTP. Click "Send OTP" first and enter the 6-digit code.';
+              otpStatus.classList.remove('hidden');
+            }
+            return;
+          }
+
+          const updated = Object.assign(getAuth(), {
+            userId: newIdEl.value.trim(),
+            password: newPassEl.value
+          });
+          try { localStorage.setItem('rmvidya_admin_auth', JSON.stringify(updated)); } catch (err) {}
+
+          if (idInput) idInput.value = updated.userId;
+          if (passInput) passInput.value = updated.password;
+          if (otpStatus) {
+            otpStatus.className = 'rounded-sm bg-light-tertiary-container text-light-on-tertiary-container px-3 py-2 font-body text-body-sm';
+            otpStatus.textContent = 'Admin User ID & Password updated! You can now sign in with "' + updated.userId + '".';
+            otpStatus.classList.remove('hidden');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

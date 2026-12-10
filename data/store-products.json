@@ -1,0 +1,86 @@
+[
+  {
+    "id": "prod-ssc-steno-combo",
+    "title": "SSC & Court Stenographer Complete Mastery Batch",
+    "category": "course",
+    "price": 799,
+    "mrp": 1499,
+    "badge": "Bestseller",
+    "deliveryFormat": "Online Portal Access + 120 Dictations",
+    "description": "Complete 80/100/120 WPM English & Hindi Pitman/Rishi Pranali dictation batch with instant transcription accuracy analysis.",
+    "highlights": [
+      "120+ progressive court & SSC dictation audios",
+      "Live transcription error & half-mistake grader",
+      "Valid for 6 months with weekly live doubt sessions"
+    ],
+    "imageUrl": "/assets/images/slide-stenography-course.jpg",
+    "actionUrl": "",
+    "live": true,
+    "featured": true,
+    "createdAt": "2026-12-01T09:00:00.000Z",
+    "updatedAt": "2026-12-01T09:00:00.000Z"
+  },
+  {
+    "id": "prod-computer-mcq-pdf",
+    "title": "3000+ Solved Computer MCQ Question Bank (Hindi & English PDF)",
+    "category": "pdf",
+    "price": 149,
+    "mrp": 299,
+    "badge": "Instant PDF",
+    "deliveryFormat": "Instant Downloadable PDF (420 Pages)",
+    "description": "Chapter-wise solved computer fundamentals, MS Office 365, networking, cyber security & shortcut keys PDF for SSC, CPCT & High Court exams.",
+    "highlights": [
+      "Bilingual Hindi + English explanations",
+      "Includes 2020–2026 previous year exam papers",
+      "Printable A4 layout with answer keys"
+    ],
+    "imageUrl": "/assets/images/slide-computer-course.jpg",
+    "actionUrl": "",
+    "live": true,
+    "featured": false,
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "updatedAt": "2026-12-02T09:00:00.000Z"
+  },
+  {
+    "id": "prod-typing-handbook-book",
+    "title": "RM-Vidya Mangal Inscript & Kruti Dev Typing Practice Book",
+    "category": "book",
+    "price": 299,
+    "mrp": 450,
+    "badge": "Printed Book",
+    "deliveryFormat": "Printed Paperback + Speed Post Delivery",
+    "description": "Structured 60-day finger placement, Alt-code mastery charts, and 150 official exam passages for Hindi & English typing tests.",
+    "highlights": [
+      "Complete Kruti Dev 010 & Mangal Remington Gail drills",
+      "150 real court & clerical exam passages",
+      "Pan-India courier dispatch within 48 hours"
+    ],
+    "imageUrl": "/assets/images/slide-typing-course.jpg",
+    "actionUrl": "",
+    "live": true,
+    "featured": false,
+    "createdAt": "2026-12-03T09:00:00.000Z",
+    "updatedAt": "2026-12-03T09:00:00.000Z"
+  },
+  {
+    "id": "prod-all-india-mock-pack",
+    "title": "All-India Government Skill & MCQ Mock Test Pass (50 Tests)",
+    "category": "mock-test",
+    "price": 249,
+    "mrp": 499,
+    "badge": "Exam Special",
+    "deliveryFormat": "Online Exam Simulator (1 Year Validity)",
+    "description": "50 full-length timed computer MCQ, typing speed, and shorthand mock tests modelled on SSC, RRB, IBPS, CPCT & High Court interfaces.",
+    "highlights": [
+      "Real exam-hall timer & negative marking scoring",
+      "Detailed scorecard & rank certificate download",
+      "Unlimited re-attempts for 12 months"
+    ],
+    "imageUrl": "/assets/images/slide-competitive-exams.jpg",
+    "actionUrl": "",
+    "live": true,
+    "featured": false,
+    "createdAt": "2026-12-04T09:00:00.000Z",
+    "updatedAt": "2026-12-04T09:00:00.000Z"
+  }
+]

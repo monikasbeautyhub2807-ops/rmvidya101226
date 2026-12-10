@@ -1,0 +1,82 @@
+[
+  {
+    "id": "RMV-2026-1043",
+    "name": "Rohan Verma",
+    "phone": "+91 9811223344",
+    "email": "rohan.verma@gmail.com",
+    "track": "Computer & Typing Test (Combined)",
+    "paidTrack": "mcq-typing",
+    "paidCourses": [
+      "computer-mcq",
+      "typing"
+    ],
+    "validity": "3 Months",
+    "expiry": "2026-12-28",
+    "status": "Active",
+    "approvalStatus": "approved",
+    "approvalNote": "Verified enrollment",
+    "approvedAt": "2026-09-28T11:25:00.000Z",
+    "feePaid": "₹299",
+    "couponCode": "",
+    "feeDiscount": "",
+    "whatsappGroupAdded": true,
+    "telegramGroupAdded": true,
+    "whatsappWelcomeSent": true,
+    "telegramWelcomeSent": true,
+    "groupJoinedAt": "2026-09-28T11:20:00.000Z",
+    "registeredAt": "2026-09-28T11:20:00.000Z"
+  },
+  {
+    "id": "RMV-2026-1044",
+    "name": "Priya Nair",
+    "phone": "+91 9988776655",
+    "email": "priya.nair@gmail.com",
+    "track": "Stenography & Typing Test (Combined)",
+    "paidTrack": "steno-typing",
+    "paidCourses": [
+      "stenography",
+      "typing"
+    ],
+    "validity": "6 Months",
+    "expiry": "2027-03-15",
+    "status": "Pending Approval",
+    "approvalStatus": "pending",
+    "approvalNote": "Awaiting admin verification",
+    "approvedAt": "",
+    "feePaid": "₹999",
+    "couponCode": "",
+    "feeDiscount": "",
+    "whatsappGroupAdded": true,
+    "telegramGroupAdded": true,
+    "whatsappWelcomeSent": false,
+    "telegramWelcomeSent": false,
+    "groupJoinedAt": "2026-09-15T14:40:00.000Z",
+    "registeredAt": "2026-09-15T14:40:00.000Z"
+  },
+  {
+    "id": "RMV-2026-1045",
+    "name": "Vikram Singh",
+    "phone": "+91 9765432109",
+    "email": "vikram.singh@gmail.com",
+    "track": "Typing Test Only (English & Hindi)",
+    "paidTrack": "typing-only",
+    "paidCourses": [
+      "typing"
+    ],
+    "validity": "1 Month",
+    "expiry": "2026-11-20",
+    "status": "Expired",
+    "approvalStatus": "approved",
+    "approvalNote": "Renewal pending",
+    "approvedAt": "2026-10-20T08:15:00.000Z",
+    "feePaid": "₹99",
+    "couponCode": "",
+    "feeDiscount": "",
+    "whatsappGroupAdded": true,
+    "telegramGroupAdded": true,
+    "whatsappWelcomeSent": true,
+    "telegramWelcomeSent": true,
+    "groupJoinedAt": "2026-10-20T08:10:00.000Z",
+    "registeredAt": "2026-10-20T08:10:00.000Z"
+  }
+]

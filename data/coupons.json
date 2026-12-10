@@ -1,0 +1,74 @@
+[
+  {
+    "code": "FREE100",
+    "type": "percent",
+    "value": 100,
+    "label": "100% Fee Redemption (Free)",
+    "description": "100% fee waiver coupon for approved candidate registration",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "code": "RMVIDYA10",
+    "type": "percent",
+    "value": 10,
+    "label": "10% off",
+    "description": "Standard 10% course registration discount",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "code": "RMVIDYA20",
+    "type": "percent",
+    "value": 20,
+    "label": "20% off",
+    "description": "20% promotional course discount",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "code": "WELCOME20",
+    "type": "percent",
+    "value": 20,
+    "label": "20% off",
+    "description": "Welcome 20% discount for new candidates",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "code": "FLAT50",
+    "type": "flat",
+    "value": 50,
+    "label": "₹50 off",
+    "description": "Flat ₹50 discount on course fees",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+    "code": "STUDENT100",
+    "type": "flat",
+    "value": 100,
+    "label": "₹100 off",
+    "description": "Flat ₹100 student scholarship discount",
+    "candidateTarget": "",
+    "maxUses": 0,
+    "usedCount": 0,
+    "active": true,
+    "updatedAt": "2026-12-08T00:00:00.000Z"
+  }
+]

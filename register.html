@@ -1,0 +1,976 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM-Vidya — Candidate Registration</title>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gurmukhi:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <meta name="description" content="Register as a candidate on RM-Vidya, select your exam track and validity plan, and pay course fees online." />
+  <meta property="og:title" content="RM-Vidya — Candidate Registration" />
+  <meta property="og:description" content="Register as a candidate on RM-Vidya, select your exam track and validity plan, and pay course fees online." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="/src/scripts/site-common.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant relative z-40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-1.5 flex flex-wrap items-center justify-between sm:justify-end gap-2 sm:gap-gutter-md">
+        <div id="google_translate_element" class="relative">
+          <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; if(!m) return; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-2.5 py-1 shadow-sm text-label-sm font-label text-light-on-surface hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline text-light-on-surface-variant">Google Translate:</span>
+            <span data-design-text-token="label-sm" class="font-bold text-light-primary">English</span>
+            <span class="material-symbols-outlined text-body-sm text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+          <div class="hidden absolute left-0 sm:left-auto sm:right-0 top-full pt-1.5 w-56 z-50">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl py-1.5 flex flex-col">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Select Language</span>
+                <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">g_translate</span>
+              </div>
+              <a href="#lang-en" class="flex items-center justify-between px-3 py-2 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                <span data-design-text-token="label-sm">English</span>
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </a>
+              <a href="#lang-hi" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">हिन्दी (Hindi)</span>
+              </a>
+              <a href="#lang-pa" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">ਪੰਜਾਬੀ (Punjabi)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <span class="hidden sm:inline-block h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+        <a href="/login.html" class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">login</span>
+          <span data-design-text-token="label-sm">Login / Register</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-gutter-lg">
+        <a href="/index.html" class="rmvidya-brand-lockup flex items-center gap-2.5 sm:gap-gutter-sm shrink-0">
+          <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem Logo" class="rmvidya-emblem-ring w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full object-cover shrink-0">
+          <div class="flex flex-col">
+            <span data-design-text-token="display-sm" class="rmvidya-brand-wordmark font-headline text-2xl sm:text-4xl lg:text-[44px] font-bold whitespace-nowrap"><span class="rmvidya-brand-rm">RM</span><span class="rmvidya-brand-dash">-</span><span class="rmvidya-brand-vidya">Vidya</span></span>
+            <span data-design-text-token="label-sm" class="rmvidya-brand-motto font-devanagari text-label-sm font-bold text-light-tertiary mt-1">ज्ञान से नई उड़ान</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Computer, Steno &amp; Typing Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-4 xl:gap-6">
+          <a href="/index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/#about" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">About RM-Vidya</span>
+          </a>
+          <a href="/mcq-dashboard.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Courses</span>
+          </a>
+          <div class="relative group">
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors pb-1 whitespace-nowrap">
+              <span data-design-text-token="label-lg">MS-Office</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="/ms-office.html?app=word" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#1E3E70] hover:bg-blue-50 font-bold"><span>MS-Word</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">description</span></a>
+                <a href="/ms-office.html?app=excel" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#155231] hover:bg-emerald-50 font-bold"><span>MS-Excel</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">table_chart</span></a>
+                <a href="/ms-office.html?app=powerpoint" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#8C331C] hover:bg-orange-50 font-bold"><span>MS-PowerPoint</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span></a>
+              </div>
+            </div>
+          </div>
+          <a href="/competitive-exams.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Govt. Jobs</span>
+          </a>
+          <a href="/#guidance" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Guidance Videos</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-gutter-sm shrink-0">
+          <a data-component-id="button-icon" data-component-type="button" data-component-variant="icon" href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp (+91 9992502807)" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-tertiary text-light-on-tertiary shadow-md hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path></svg>
+          </a>
+          <button id="mobile-nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-4 py-3 flex flex-col gap-2">
+        <a href="/index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Home</a>
+        <a href="/mcq-dashboard.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Computer MCQ Tests</a>
+        <a href="/mcq-dashboard.html?tab=govt-exam" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Govt. Exam Preparation Mock Tests</a>
+        <a href="/typing-test.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Typing Test &amp; Learn Typing</a>
+        <a href="/ms-office.html?app=word" class="font-label text-label-lg text-[#1E3E70] hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">MS-Office (Word, Excel &amp; PowerPoint)</a>
+        <a href="/stenography-test.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Stenography Test</a>
+        <a href="/competitive-exams.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Govt. Jobs &amp; Exams</a>
+        <a href="/#guidance" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5 border-b border-light-outline-variant/50">Guidance Videos</a>
+        <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary py-1.5">Contact</a>
+      </nav>
+      <script>
+        (function(){
+          var btn = document.getElementById('mobile-nav-toggle');
+          var drawer = document.getElementById('mobile-nav-drawer');
+          if(btn && drawer){
+            btn.addEventListener('click', function(){
+              var open = !drawer.classList.contains('hidden');
+              drawer.classList.toggle('hidden');
+              btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+            });
+          }
+        })();
+      </script>
+    </header>
+
+    <!-- Main Centered Registration Form -->
+    <main class="flex-1 bg-light-surface surface-3d-texture py-8 sm:py-section">
+      <div class="max-w-2xl mx-auto px-4 sm:px-page-margin flex flex-col gap-gutter-md">
+        <!-- Serial Flow Stepper -->
+        <nav aria-label="Registration Flow" class="flex flex-wrap items-center justify-center gap-2 text-label-sm font-label">
+          <a href="/index.html" class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary">1. Front Page</a>
+          <span aria-hidden="true" class="text-light-on-surface-variant">→</span>
+          <span class="px-3 py-1 rounded-full bg-light-primary text-light-on-primary font-bold">2. Register &amp; Pay Fee</span>
+          <span aria-hidden="true" class="text-light-on-surface-variant">→</span>
+          <a href="/login.html" class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant hover:border-light-primary">3. Candidate Login</a>
+          <span aria-hidden="true" class="text-light-on-surface-variant">→</span>
+          <span class="px-3 py-1 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface-variant">4. Paid Course Access</span>
+        </nav>
+
+        <div class="card-3d-metric border border-accent-gold rounded-lg p-5 sm:p-8 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs border-b border-light-outline-variant pb-gutter-md">
+            <div class="flex items-center gap-gutter-xs text-light-tertiary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">person_add</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Step 2 • New Candidate Enrollment &amp; Course Fee</span>
+            </div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Candidate Registration
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Select your course, pay the course fee, and unlock login access for that course.
+            </p>
+          </div>
+
+          <form id="candidate-register-form" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Candidate Full Name</span>
+                <input id="reg-name" type="text" required placeholder="e.g. Ananya Sharma" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              </label>
+
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">WhatsApp Number</span>
+                <input id="reg-mobile" type="tel" inputmode="numeric" required placeholder="+91 98765 43210" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label data-component-id="input-field-email" data-component-type="input-field" data-component-variant="email" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Gmail Address</span>
+                <input id="reg-email" type="email" required placeholder="candidate@gmail.com" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Select Course (Fee-Locked Access)</span>
+                <select id="exam-track" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+                  <option value="mcq-only">Computer MCQ Test Only</option>
+                  <option value="typing-only">Typing Test Only (English &amp; Hindi)</option>
+                  <option value="steno-only">Stenography Test Only (Dictation)</option>
+                  <option value="mcq-typing" selected>Computer &amp; Typing Test (Combined)</option>
+                  <option value="steno-typing">Stenography &amp; Typing Test (Combined)</option>
+                  <option value="all">All Courses Combo (Computer, Typing &amp; Steno)</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Create Password</span>
+                <input id="reg-password" type="password" minlength="8" required placeholder="Minimum 8 characters" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Confirm Password</span>
+                <input id="reg-confirm-password" type="password" minlength="8" required placeholder="Re-enter password" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+              </label>
+            </div>
+            <div id="register-error" class="hidden rounded-md bg-light-error-container text-light-on-error-container px-3.5 py-2.5 font-body text-body-sm" role="alert"></div>
+
+            <!-- Authorised Candidate Photo (Self Upload) -->
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-4 flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-xs border-b border-light-outline-variant pb-gutter-xs">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">badge</span>
+                  <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Authorised Candidate Photo</h2>
+                </div>
+                <span id="photo-status-badge" data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface-variant">
+                  Optional
+                </span>
+              </div>
+
+              <div class="flex flex-col sm:flex-row items-start sm:items-center gap-gutter-md">
+                <div class="w-24 h-24 rounded-md border-2 border-dashed border-accent-gold bg-light-surface-container-lowest flex items-center justify-center overflow-hidden shrink-0 shadow-sm">
+                  <img referrerpolicy="no-referrer" id="candidate-photo-preview" src="/assets/images/candidate-avatar-ananya.jpg" alt="Uploaded Candidate Photo Preview" class="hidden w-full h-full object-cover">
+                  <span id="candidate-photo-placeholder" class="material-symbols-outlined text-headline-lg text-light-outline" aria-hidden="true">person</span>
+                </div>
+
+                <div class="flex-1 flex flex-col gap-gutter-xs">
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Upload a clear, recent passport-style photograph (optional). If provided, this photo will be displayed on your Candidate Dashboard, Computer MCQ Test, Typing Test, and Stenography Test.
+                  </p>
+                  <div class="flex flex-wrap items-center gap-gutter-sm">
+                    <label for="candidate-photo-input" class="btn-3d-navy inline-flex items-center gap-gutter-xs px-4 py-2 rounded-sm text-light-on-primary font-label text-label-sm cursor-pointer">
+                      <span class="material-symbols-outlined text-body-md" aria-hidden="true">upload</span>
+                      <span data-design-text-token="label-sm">Upload Candidate Photo</span>
+                    </label>
+                    <input id="candidate-photo-input" type="file" accept="image/jpeg,image/png,image/webp" class="sr-only">
+                    <span id="candidate-photo-filename" data-design-text-token="body-sm" class="font-mono text-body-sm text-light-on-surface-variant">JPG, PNG or WebP • Auto-compressed to ≤ 50 KB</span>
+                  </div>
+                </div>
+              </div>
+
+              <label class="inline-flex items-start gap-gutter-xs cursor-pointer pt-1">
+                <input id="photo-auth-checkbox" type="checkbox" class="mt-0.5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface">
+                  I authorise RM-Vidya to use this self-uploaded photograph as my official candidate identity across all tests and result dashboards (when uploaded).
+                </span>
+              </label>
+            </div>
+
+            <!-- Online Payment Option Section -->
+            <div class="rounded-md bg-light-surface-container-low border border-accent-gold p-5 flex flex-col gap-gutter-md">
+              <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-xs">
+                <div class="flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">payments</span>
+                  <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Online Payment Option</h2>
+                </div>
+                <span id="fee-badge" data-design-text-token="label-sm" class="px-3 py-1 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm tabular-nums">
+                  Fee: ₹599 • 6 Months
+                </span>
+              </div>
+
+              <!-- Validity Period Selector -->
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Validity Period</span>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-xs" role="group" aria-label="Payment Validity Period">
+                  <button type="button" data-period="1m" data-validity="1 Month" aria-pressed="false" class="validity-btn px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary tabular-nums flex flex-col items-center">
+                    <span data-design-text-token="label-sm">1 Month</span>
+                    <span class="validity-price text-label-sm opacity-80">₹199</span>
+                  </button>
+                  <button type="button" data-period="3m" data-validity="3 Months" aria-pressed="false" class="validity-btn px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary tabular-nums flex flex-col items-center">
+                    <span data-design-text-token="label-sm">3 Months</span>
+                    <span class="validity-price text-label-sm opacity-80">₹299</span>
+                  </button>
+                  <button type="button" data-period="6m" data-validity="6 Months" aria-pressed="true" class="validity-btn px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums flex flex-col items-center">
+                    <span data-design-text-token="label-sm">6 Months</span>
+                    <span class="validity-price text-label-sm opacity-90">₹599</span>
+                  </button>
+                  <button type="button" data-period="12m" data-validity="12 Months" aria-pressed="false" class="validity-btn px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary tabular-nums flex flex-col items-center">
+                    <span data-design-text-token="label-sm">12 Months</span>
+                    <span class="validity-price text-label-sm opacity-80">₹799</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Payment Method Tabs -->
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-xs" role="tablist" aria-label="Payment Method">
+                <button type="button" role="tab" aria-selected="true" data-pay-panel="pay-qr" class="pay-tab px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm inline-flex items-center justify-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">qr_code_2</span>
+                  <span data-design-text-token="label-sm">QR / UPI</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-pay-panel="pay-credit" class="pay-tab px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary inline-flex items-center justify-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">credit_card</span>
+                  <span data-design-text-token="label-sm">Credit Card</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-pay-panel="pay-debit" class="pay-tab px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary inline-flex items-center justify-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">payments</span>
+                  <span data-design-text-token="label-sm">Debit Card</span>
+                </button>
+                <button type="button" role="tab" aria-selected="false" data-pay-panel="pay-netbanking" class="pay-tab px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary inline-flex items-center justify-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">account_balance</span>
+                  <span data-design-text-token="label-sm">Net Banking</span>
+                </button>
+              </div>
+
+              <!-- Panel 1: QR Scanner / UPI -->
+              <div id="pay-qr" class="pay-panel bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col sm:flex-row items-center gap-gutter-md">
+                <div class="w-28 h-28 rounded-md bg-white border border-light-outline-variant p-2 shrink-0 flex items-center justify-center">
+                  <svg viewBox="0 0 100 100" class="w-full h-full fill-light-primary" aria-label="UPI QR Scanner Code">
+                    <rect x="6" y="6" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="5"></rect>
+                    <rect x="14" y="14" width="12" height="12"></rect>
+                    <rect x="66" y="6" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="5"></rect>
+                    <rect x="74" y="14" width="12" height="12"></rect>
+                    <rect x="6" y="66" width="28" height="28" rx="3" fill="none" stroke="currentColor" stroke-width="5"></rect>
+                    <rect x="14" y="74" width="12" height="12"></rect>
+                    <rect x="42" y="10" width="8" height="8"></rect>
+                    <rect x="52" y="20" width="8" height="8"></rect>
+                    <rect x="42" y="34" width="16" height="8"></rect>
+                    <rect x="10" y="44" width="12" height="8"></rect>
+                    <rect x="30" y="44" width="10" height="14"></rect>
+                    <rect x="48" y="48" width="12" height="12"></rect>
+                    <rect x="68" y="44" width="10" height="8"></rect>
+                    <rect x="84" y="48" width="10" height="14"></rect>
+                    <rect x="44" y="68" width="12" height="8"></rect>
+                    <rect x="64" y="66" width="14" height="10"></rect>
+                    <rect x="82" y="70" width="12" height="12"></rect>
+                    <rect x="44" y="82" width="16" height="12"></rect>
+                    <rect x="68" y="82" width="10" height="12"></rect>
+                  </svg>
+                </div>
+                <div class="flex-1 flex flex-col gap-gutter-xs w-full">
+                  <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">Scan QR with GPay, PhonePe, Paytm or BHIM UPI</p>
+                  <p id="upi-amount-label" data-design-text-token="body-sm" class="font-mono text-body-sm text-light-tertiary">UPI ID: rmvidya@sbi • Amount: ₹599 (6 Months)</p>
+                  <input type="text" placeholder="Enter 12-digit UPI / UTR Reference No." class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm text-light-on-surface placeholder:text-light-outline">
+                </div>
+              </div>
+
+              <!-- Panel 2: Credit Card -->
+              <div id="pay-credit" class="pay-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-gutter-sm">
+                <input type="text" placeholder="Credit Card Number (Visa / Mastercard / RuPay)" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <input type="text" placeholder="MM / YY" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                  <input type="password" maxlength="4" placeholder="CVV" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                  <input type="text" placeholder="Cardholder Name" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-body text-body-sm">
+                </div>
+              </div>
+
+              <!-- Panel 3: Debit Card -->
+              <div id="pay-debit" class="pay-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-gutter-sm">
+                <input type="text" placeholder="Debit Card Number (RuPay / Visa / Maestro)" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm">
+                  <input type="text" placeholder="MM / YY" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                  <input type="password" maxlength="4" placeholder="CVV" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm">
+                  <input type="text" placeholder="Cardholder Name" class="input-3d-recessed rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-body text-body-sm">
+                </div>
+              </div>
+
+              <!-- Panel 4: Net Banking -->
+              <div id="pay-netbanking" class="pay-panel hidden bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-gutter-sm">
+                <select class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-body text-body-sm">
+                  <option>State Bank of India (SBI)</option>
+                  <option>HDFC Bank</option>
+                  <option>ICICI Bank</option>
+                  <option>Punjab National Bank (PNB)</option>
+                  <option>Axis Bank</option>
+                  <option>Canara Bank</option>
+                </select>
+                <input type="text" placeholder="Account Holder Name (Optional)" class="input-3d-recessed w-full rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-body text-body-sm">
+              </div>
+
+              <!-- 100% Fee Redemption Notice (Shown when final payable fee is ₹0) -->
+              <div id="free-waiver-banner" class="hidden rounded-md bg-emerald-50 border border-emerald-400 px-4 py-3 flex items-start gap-2.5 text-emerald-950" role="status">
+                <span class="material-symbols-outlined text-title-md text-emerald-700 shrink-0 mt-0.5" aria-hidden="true">verified</span>
+                <div class="flex flex-col gap-0.5">
+                  <span class="font-label text-label-sm font-bold">100% Fee Redemption Applied — ₹0 Payable</span>
+                  <span class="font-body text-body-sm text-emerald-900">Your full course fee is waived by this coupon. No UPI, card, or bank transfer is required — submit your registration request below for Admin approval.</span>
+                </div>
+              </div>
+
+              <!-- Discount Coupon Redeem -->
+              <div class="pt-gutter-xs border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+                <label for="coupon-input" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface flex items-center gap-1.5">
+                  <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">confirmation_number</span>
+                  <span>Discount / 100% Fee Redemption Coupon</span>
+                </label>
+                <div class="flex flex-col sm:flex-row gap-gutter-xs">
+                  <input id="coupon-input" type="text" placeholder="Enter coupon code (e.g. FREE100, RMVIDYA10, FLAT50)" class="input-3d-recessed flex-1 rounded-sm border border-light-outline bg-light-surface-container-lowest px-3 py-2 font-mono text-body-sm uppercase text-light-on-surface placeholder:text-light-outline placeholder:normal-case focus:border-light-primary focus:outline-none focus:ring-2 focus:ring-light-primary">
+                  <button id="apply-coupon-btn" type="button" class="px-4 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm hover:opacity-95 shrink-0 inline-flex items-center justify-center gap-1.5">
+                    <span class="material-symbols-outlined text-body-md" aria-hidden="true">redeem</span>
+                    <span data-design-text-token="label-sm">Apply Coupon</span>
+                  </button>
+                  <button id="remove-coupon-btn" type="button" class="hidden px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary shrink-0">
+                    <span data-design-text-token="label-sm">Remove</span>
+                  </button>
+                </div>
+                <p id="coupon-status" data-design-text-token="body-sm" class="hidden font-body text-body-sm text-light-tertiary" role="status"></p>
+              </div>
+            </div>
+
+            <!-- Auto-Enrollment into RM-Vidya WhatsApp Business & Telegram Groups -->
+            <div id="register-group-auto-card" class="rounded-md bg-light-surface-container-low border border-light-tertiary/40 p-4 flex flex-col gap-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Group Emblem" class="w-8 h-8 rounded-full object-cover border border-accent-gold shrink-0">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm font-bold text-light-on-surface">
+                    Automatic RM-Vidya WhatsApp Business &amp; Telegram Group Membership
+                  </span>
+                </div>
+                <span class="px-2.5 py-0.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-[11px] font-bold">
+                  Auto-Added on Registration
+                </span>
+              </div>
+              <label class="inline-flex items-start gap-2 cursor-pointer">
+                <input id="auto-group-join-check" type="checkbox" checked class="mt-0.5 rounded-sm border-light-outline text-light-primary focus:ring-light-primary">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Your registered WhatsApp number &amp; profile are automatically added to the official <strong>RM-Vidya WhatsApp Business Group</strong> and <strong>RM-Vidya Telegram Group</strong> for live Govt. Jobs notifications, Admit Cards, Results &amp; class updates.
+                </span>
+              </label>
+            </div>
+
+            <div id="register-success" class="hidden rounded-md bg-light-tertiary-container border border-light-tertiary text-light-on-tertiary-container p-4 flex flex-col gap-3" role="status">
+              <div class="flex items-start gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true">check_circle</span>
+                <div class="flex flex-col gap-0.5">
+                  <span id="register-success-title" data-design-text-token="label-sm" class="font-label text-label-sm font-bold">Payment &amp; Registration successful!</span>
+                  <span id="register-success-group-msg" data-design-text-token="body-sm" class="font-body text-body-sm">You have been automatically added to RM-Vidya WhatsApp Business &amp; Telegram Groups.</span>
+                </div>
+              </div>
+              <div class="flex flex-wrap items-center gap-2 pt-1">
+                <a id="reg-open-wa-group" data-rmvidya-whatsapp-link href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-sm bg-light-tertiary text-light-on-tertiary font-label text-label-sm inline-flex items-center gap-1.5 hover:opacity-90">
+                  <span>Open WhatsApp Business Group</span>
+                </a>
+                <a id="reg-open-tg-group" data-rmvidya-telegram-link href="https://t.me/RMVidyaOfficial" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-sm bg-[#229ED9] text-white font-label text-label-sm inline-flex items-center gap-1.5 hover:opacity-90">
+                  <span>Open Telegram Group</span>
+                </a>
+                <a href="/login.html" class="px-3.5 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm inline-flex items-center gap-1.5 hover:opacity-90">
+                  <span>Proceed to Candidate Login →</span>
+                </a>
+              </div>
+            </div>
+
+            <button id="register-submit-btn" type="submit" class="btn-3d-gold w-full py-3 rounded-md text-white font-label text-label-lg inline-flex items-center justify-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
+              <span id="pay-submit-label" data-design-text-token="label-lg">Pay ₹599 (6 Months) &amp; Create Candidate Account</span>
+            </button>
+          </form>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <a href="/login.html" class="font-label text-label-sm text-light-primary hover:underline">
+              <span data-design-text-token="label-sm">Already registered? Candidate Login</span>
+            </a>
+            <a href="/admin-login.html" class="font-label text-label-sm text-light-on-surface-variant hover:text-light-primary hover:underline">
+              <span data-design-text-token="label-sm">Admin Portal Login</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-footer-parchment text-on-footer-parchment border-t-4 border-accent-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem" class="w-12 h-12 rounded-full object-cover border border-accent-gold shrink-0">
+          <div>
+            <p data-design-text-token="title-md" class="font-headline text-title-md text-accent-gold">RM-Vidya</p>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-footer-parchment">Sector 19, Panchkula-134113 (Hry.) • +91 9992502807</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-md font-label text-label-sm">
+          <a href="/login.html" class="underline hover:text-accent-gold"><span data-design-text-token="label-sm">Candidate Login</span></a>
+          <a href="/admin-login.html" class="underline hover:text-accent-gold"><span data-design-text-token="label-sm">Admin Login</span></a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const trackSelect = document.getElementById('exam-track');
+      const feeBadge = document.getElementById('fee-badge');
+      const upiAmount = document.getElementById('upi-amount-label');
+      const paySubmitLabel = document.getElementById('pay-submit-label');
+      const validityBtns = document.querySelectorAll('.validity-btn');
+      const couponInput = document.getElementById('coupon-input');
+      const applyCouponBtn = document.getElementById('apply-coupon-btn');
+      const removeCouponBtn = document.getElementById('remove-coupon-btn');
+      const couponStatus = document.getElementById('coupon-status');
+
+      let PRICING = {
+        'mcq-only': { '1m': 149, '3m': 249, '6m': 449, '12m': 649 },
+        'typing-only': { '1m': 99, '3m': 199, '6m': 299, '12m': 499 },
+        'steno-only': { '1m': 349, '3m': 599, '6m': 799, '12m': 999 },
+        'mcq-typing': { '1m': 199, '3m': 299, '6m': 599, '12m': 799 },
+        'steno-typing': { '1m': 499, '3m': 799, '6m': 999, '12m': 1199 },
+        'all': { '1m': 599, '3m': 899, '6m': 1299, '12m': 1599 }
+      };
+
+      const freeWaiverBanner = document.getElementById('free-waiver-banner');
+
+      let COUPONS = {
+        'FREE100': { type: 'percent', value: 100, label: '100% Fee Redemption (Free)', active: true, candidateTarget: '' },
+        'RMVIDYA10': { type: 'percent', value: 10, label: '10% off', active: true, candidateTarget: '' },
+        'RMVIDYA20': { type: 'percent', value: 20, label: '20% off', active: true, candidateTarget: '' },
+        'WELCOME20': { type: 'percent', value: 20, label: '20% off', active: true, candidateTarget: '' },
+        'FLAT50': { type: 'flat', value: 50, label: '₹50 off', active: true, candidateTarget: '' },
+        'STUDENT100': { type: 'flat', value: 100, label: '₹100 off', active: true, candidateTarget: '' }
+      };
+
+      let upiId = 'rmvidya@sbi';
+      try {
+        const cmsRaw = localStorage.getItem('rmvidya_cms_v1');
+        if (cmsRaw) {
+          const cms = JSON.parse(cmsRaw);
+          if (cms.pricing) PRICING = Object.assign(PRICING, cms.pricing);
+          if (cms.coupons && Object.keys(cms.coupons).length) COUPONS = cms.coupons;
+          if (cms.upi) upiId = cms.upi;
+        }
+      } catch (e) {}
+
+      // Fetch live editable coupons from server so Admin changes apply immediately across all devices
+      fetch('/api/coupons?active=1', { headers: { Accept: 'application/json' } })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (data) {
+          if (data && data.couponMap) {
+            COUPONS = data.couponMap;
+            updatePricing();
+          }
+        })
+        .catch(function () {});
+
+      let activePeriod = '6m';
+      let activeValidity = '6 Months';
+      let appliedCoupon = null;
+
+      function getBaseFee() {
+        const track = trackSelect ? trackSelect.value : 'mcq-typing';
+        const trackPrices = PRICING[track] || PRICING['mcq-typing'];
+        return trackPrices[activePeriod] || 599;
+      }
+
+      function updatePricing() {
+        const track = trackSelect ? trackSelect.value : 'mcq-typing';
+        const trackPrices = PRICING[track] || PRICING['mcq-typing'];
+        const baseFee = getBaseFee();
+
+        validityBtns.forEach(function (btn) {
+          const period = btn.dataset.period;
+          const priceEl = btn.querySelector('.validity-price');
+          if (priceEl && period && trackPrices[period] !== undefined) {
+            priceEl.textContent = '₹' + trackPrices[period];
+          }
+        });
+
+        let discount = 0;
+        if (appliedCoupon && COUPONS[appliedCoupon]) {
+          const c = COUPONS[appliedCoupon];
+          discount = c.type === 'percent' ? Math.round(baseFee * (c.value / 100)) : c.value;
+          discount = Math.min(discount, baseFee);
+        }
+        const finalFee = Math.max(0, baseFee - discount);
+        const isFullWaiver = finalFee === 0 && Boolean(appliedCoupon);
+
+        if (freeWaiverBanner) {
+          freeWaiverBanner.classList.toggle('hidden', !isFullWaiver);
+        }
+
+        if (feeBadge) {
+          if (isFullWaiver) {
+            feeBadge.textContent = 'Fee: ₹0 (100% Redeemed) • ' + activeValidity;
+          } else if (discount > 0) {
+            feeBadge.textContent = 'Fee: ₹' + finalFee + ' (Saved ₹' + discount + ') • ' + activeValidity;
+          } else {
+            feeBadge.textContent = 'Fee: ₹' + finalFee + ' • ' + activeValidity;
+          }
+        }
+        if (upiAmount) {
+          upiAmount.textContent = isFullWaiver
+            ? '100% Fee Redemption Applied • Amount Payable: ₹0 (' + activeValidity + ')'
+            : 'UPI ID: ' + upiId + ' • Amount: ₹' + finalFee + ' (' + activeValidity + ')';
+        }
+        if (paySubmitLabel) {
+          paySubmitLabel.textContent = isFullWaiver
+            ? 'Redeem 100% Free (' + activeValidity + ') & Submit Registration Request'
+            : 'Pay ₹' + finalFee + ' (' + activeValidity + ') & Submit Registration Request';
+        }
+
+        if (couponStatus && appliedCoupon && COUPONS[appliedCoupon]) {
+          couponStatus.className = 'font-body text-body-sm text-light-tertiary font-bold';
+          couponStatus.textContent = isFullWaiver
+            ? appliedCoupon + ' applied — 100% Fee Redemption! Full ₹' + discount + ' waived (₹0 payable).'
+            : appliedCoupon + ' applied — ₹' + discount + ' saved (' + COUPONS[appliedCoupon].label + ').';
+          couponStatus.classList.remove('hidden');
+        }
+      }
+      updatePricing();
+
+      if (applyCouponBtn && couponInput && couponStatus) {
+        applyCouponBtn.addEventListener('click', function () {
+          const code = couponInput.value.trim().toUpperCase();
+          if (!code) {
+            couponStatus.className = 'font-body text-body-sm text-light-error';
+            couponStatus.textContent = 'Please enter a coupon code.';
+            couponStatus.classList.remove('hidden');
+            return;
+          }
+          const emailVal = (document.getElementById('reg-email') && document.getElementById('reg-email').value || '').trim();
+          const mobileVal = (document.getElementById('reg-mobile') && document.getElementById('reg-mobile').value || '').trim();
+          applyCouponBtn.disabled = true;
+
+          fetch('/api/coupons/validate', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              code: code,
+              email: emailVal,
+              mobile: mobileVal,
+              baseFee: getBaseFee()
+            })
+          })
+            .then(function (r) {
+              return r.json().then(function (d) { return { ok: r.ok, data: d }; });
+            })
+            .then(function (res) {
+              if (!res.ok || !res.data || !res.data.ok || !res.data.coupon) {
+                couponStatus.className = 'font-body text-body-sm text-light-error';
+                couponStatus.textContent = (res.data && res.data.error) || 'Invalid or inactive coupon code.';
+                couponStatus.classList.remove('hidden');
+                return;
+              }
+              COUPONS[res.data.coupon.code] = res.data.coupon;
+              appliedCoupon = res.data.coupon.code;
+              couponInput.value = appliedCoupon;
+              couponInput.disabled = true;
+              applyCouponBtn.classList.add('hidden');
+              if (removeCouponBtn) removeCouponBtn.classList.remove('hidden');
+              updatePricing();
+            })
+            .catch(function () {
+              // Local fallback if network temporarily unavailable
+              if (!COUPONS[code] || COUPONS[code].active === false) {
+                couponStatus.className = 'font-body text-body-sm text-light-error';
+                couponStatus.textContent = 'Invalid coupon code. Please verify with RM-Vidya Admin.';
+                couponStatus.classList.remove('hidden');
+                return;
+              }
+              appliedCoupon = code;
+              couponInput.value = code;
+              couponInput.disabled = true;
+              applyCouponBtn.classList.add('hidden');
+              if (removeCouponBtn) removeCouponBtn.classList.remove('hidden');
+              updatePricing();
+            })
+            .finally(function () {
+              applyCouponBtn.disabled = false;
+            });
+        });
+      }
+
+      if (removeCouponBtn && couponInput && applyCouponBtn && couponStatus) {
+        removeCouponBtn.addEventListener('click', function () {
+          appliedCoupon = null;
+          couponInput.disabled = false;
+          couponInput.value = '';
+          removeCouponBtn.classList.add('hidden');
+          applyCouponBtn.classList.remove('hidden');
+          couponStatus.classList.add('hidden');
+          updatePricing();
+        });
+      }
+
+      if (trackSelect) {
+        trackSelect.addEventListener('change', updatePricing);
+      }
+
+      validityBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activePeriod = btn.dataset.period || '6m';
+          activeValidity = btn.dataset.validity || '6 Months';
+          validityBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'validity-btn px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary tabular-nums flex flex-col items-center';
+            const p = b.querySelector('.validity-price');
+            if (p) p.className = 'validity-price text-label-sm opacity-80';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'validity-btn px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums flex flex-col items-center';
+          const activeP = btn.querySelector('.validity-price');
+          if (activeP) activeP.className = 'validity-price text-label-sm opacity-90';
+          updatePricing();
+        });
+      });
+
+      const payTabs = document.querySelectorAll('.pay-tab');
+      const payPanels = document.querySelectorAll('.pay-panel');
+      payTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          const targetId = tab.dataset.payPanel;
+          payTabs.forEach(function (t) {
+            t.setAttribute('aria-selected', 'false');
+            t.className = 'pay-tab px-3 py-2 rounded-sm bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm hover:border-light-primary inline-flex items-center justify-center gap-gutter-xs';
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.className = 'pay-tab px-3 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm inline-flex items-center justify-center gap-gutter-xs';
+          payPanels.forEach(function (p) {
+            if (p.id === targetId) p.classList.remove('hidden');
+            else p.classList.add('hidden');
+          });
+        });
+      });
+
+      const photoInput = document.getElementById('candidate-photo-input');
+      const photoPreview = document.getElementById('candidate-photo-preview');
+      const photoPlaceholder = document.getElementById('candidate-photo-placeholder');
+      const photoFilename = document.getElementById('candidate-photo-filename');
+      const photoBadge = document.getElementById('photo-status-badge');
+
+      if (photoInput && photoPreview && photoPlaceholder) {
+        photoInput.addEventListener('change', function () {
+          const file = photoInput.files && photoInput.files[0];
+          if (!file) return;
+
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            const rawUrl = ev.target && ev.target.result;
+            if (typeof rawUrl !== 'string') return;
+
+            const img = new Image();
+            img.onload = function () {
+              const maxDim = 400;
+              let w = img.naturalWidth || img.width;
+              let h = img.naturalHeight || img.height;
+              if (w > maxDim || h > maxDim) {
+                if (w >= h) {
+                  h = Math.round((h * maxDim) / w);
+                  w = maxDim;
+                } else {
+                  w = Math.round((w * maxDim) / h);
+                  h = maxDim;
+                }
+              }
+
+              const canvas = document.createElement('canvas');
+              canvas.width = w;
+              canvas.height = h;
+              const ctx = canvas.getContext('2d');
+              ctx.drawImage(img, 0, 0, w, h);
+
+              let quality = 0.85;
+              let compressedUrl = canvas.toDataURL('image/jpeg', quality);
+              const estimateBytes = function (url) {
+                const base64 = url.split(',')[1] || '';
+                return Math.round((base64.length * 3) / 4);
+              };
+
+              while (estimateBytes(compressedUrl) > 50 * 1024 && quality > 0.15) {
+                quality -= 0.08;
+                compressedUrl = canvas.toDataURL('image/jpeg', quality);
+              }
+
+              const finalKb = Math.max(1, Math.round(estimateBytes(compressedUrl) / 1024));
+              photoPreview.src = compressedUrl;
+              photoPreview.classList.remove('hidden');
+              photoPlaceholder.classList.add('hidden');
+              if (photoFilename) photoFilename.textContent = file.name + ' (' + finalKb + ' KB compressed)';
+              if (photoBadge) {
+                photoBadge.textContent = 'Compressed • ' + finalKb + ' KB';
+                photoBadge.className = 'px-2.5 py-0.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm';
+              }
+              try { localStorage.setItem('rmvidya_candidate_photo', compressedUrl); } catch (err) {}
+            };
+            img.src = rawUrl;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      const TRACK_COURSES = {
+        'mcq-only': ['computer-mcq'],
+        'typing-only': ['typing'],
+        'steno-only': ['stenography'],
+        'mcq-typing': ['computer-mcq', 'typing'],
+        'steno-typing': ['stenography', 'typing'],
+        'all': ['computer-mcq', 'typing', 'stenography']
+      };
+
+      const form = document.getElementById('candidate-register-form');
+      const status = document.getElementById('register-success');
+      const submitBtn = document.getElementById('register-submit-btn');
+      const successTitle = document.getElementById('register-success-title');
+      const successGroupMsg = document.getElementById('register-success-group-msg');
+      const openWaGroupLink = document.getElementById('reg-open-wa-group');
+      const openTgGroupLink = document.getElementById('reg-open-tg-group');
+
+      function computeCurrentFee() {
+        const track = trackSelect ? trackSelect.value : 'mcq-typing';
+        const trackPrices = PRICING[track] || PRICING['mcq-typing'];
+        const baseFee = trackPrices[activePeriod] || 599;
+        let discount = 0;
+        if (appliedCoupon && COUPONS[appliedCoupon]) {
+          const c = COUPONS[appliedCoupon];
+          discount = c.type === 'percent' ? Math.round(baseFee * (c.value / 100)) : c.value;
+          discount = Math.min(discount, baseFee);
+        }
+        return Math.max(0, baseFee - discount);
+      }
+
+      function computeExpiryIso(validityText) {
+        const d = new Date();
+        const m = String(validityText || '').match(/(\d+)/);
+        const months = m ? Math.max(1, Math.min(36, parseInt(m[1], 10))) : 6;
+        d.setMonth(d.getMonth() + months);
+        return d.toISOString().slice(0, 10);
+      }
+
+      function safeGroupUrl(raw, fallback) {
+        const s = String(raw || '').trim();
+        return /^https:\/\//i.test(s) ? s : fallback;
+      }
+
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const errEl = document.getElementById('register-error');
+          if (errEl) { errEl.classList.add('hidden'); errEl.textContent = ''; }
+          const nameEl = document.getElementById('reg-name');
+          const mobileEl = document.getElementById('reg-mobile');
+          const emailEl = document.getElementById('reg-email');
+          const passInputs = form.querySelectorAll('input[type="password"]');
+          const pwd1 = passInputs && passInputs[0] ? passInputs[0].value : '';
+          const pwd2 = passInputs && passInputs[1] ? passInputs[1].value : '';
+          if (pwd1.length < 8) {
+            if (errEl) {
+              errEl.textContent = 'Password must be at least 8 characters long.';
+              errEl.classList.remove('hidden');
+              errEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+            return;
+          }
+          if (pwd1 !== pwd2) {
+            if (errEl) {
+              errEl.textContent = 'Passwords do not match. Please re-enter your password.';
+              errEl.classList.remove('hidden');
+              errEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            }
+            return;
+          }
+          const track = trackSelect ? trackSelect.value : 'mcq-typing';
+          const trackLabel = trackSelect && trackSelect.options[trackSelect.selectedIndex]
+            ? trackSelect.options[trackSelect.selectedIndex].text
+            : track;
+          const baseFee = getBaseFee();
+          const finalFee = computeCurrentFee();
+          const discountAmt = Math.max(0, baseFee - finalFee);
+          const isFullWaiver = finalFee === 0 && Boolean(appliedCoupon);
+          const feePaidLabel = isFullWaiver
+            ? '₹0 (100% Coupon: ' + appliedCoupon + ')'
+            : ('₹' + finalFee);
+          const expiryIso = computeExpiryIso(activeValidity);
+
+          const record = {
+            name: (nameEl ? nameEl.value : '').trim() || 'Registered Candidate',
+            mobile: (mobileEl ? mobileEl.value : '').trim(),
+            email: (emailEl ? emailEl.value : '').trim(),
+            password: passInputs && passInputs[0] ? passInputs[0].value : '',
+            paidTrack: track,
+            trackLabel: trackLabel,
+            paidCourses: TRACK_COURSES[track] || ['computer-mcq'],
+            validity: activeValidity,
+            expiry: expiryIso,
+            feePaid: feePaidLabel,
+            couponCode: appliedCoupon || '',
+            feeDiscount: discountAmt > 0 ? ('₹' + discountAmt) : '',
+            paymentStatus: isFullWaiver ? 'coupon-100-free' : 'paid',
+            approvalStatus: 'pending',
+            status: 'Pending Approval',
+            approvalNote: 'Registration request submitted — awaiting Admin approval',
+            whatsappGroupAdded: true,
+            telegramGroupAdded: true,
+            registeredAt: new Date().toISOString()
+          };
+
+          try {
+            const existing = JSON.parse(localStorage.getItem('rmvidya_registered_candidates') || '[]');
+            const filtered = existing.filter(function (c) {
+              return c.email !== record.email && c.mobile !== record.mobile;
+            });
+            filtered.push(record);
+            localStorage.setItem('rmvidya_registered_candidates', JSON.stringify(filtered));
+          } catch (err) {}
+
+          if (submitBtn) submitBtn.disabled = true;
+
+          // Submit registration request to server (excluding password) for Admin approval & group enrollment
+          fetch('/api/candidates/register', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+            body: JSON.stringify({
+              name: record.name,
+              mobile: record.mobile,
+              email: record.email,
+              trackLabel: record.trackLabel,
+              paidTrack: record.paidTrack,
+              paidCourses: record.paidCourses,
+              validity: record.validity,
+              feePaid: record.feePaid,
+              couponCode: record.couponCode,
+              feeDiscount: record.feeDiscount
+            })
+          })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (data) {
+              const cand = data && data.candidate ? data.candidate : null;
+              const candId = cand && cand.id ? cand.id : ('RMV-' + new Date().getFullYear() + '-' + String(Math.floor(2000 + Math.random() * 7000)));
+              const waUrl = safeGroupUrl(data && data.whatsappGroupUrl, 'https://wa.me/919992502807');
+              const tgUrl = safeGroupUrl(data && data.telegramGroupUrl, 'https://t.me/RMVidyaOfficial');
+
+              // Also sync into Admin CMS localStorage (never storing password)
+              try {
+                const cmsRaw = localStorage.getItem('rmvidya_cms_v1');
+                const cmsObj = cmsRaw ? JSON.parse(cmsRaw) : {};
+                const list = Array.isArray(cmsObj.candidates) ? cmsObj.candidates : [];
+                const cmsEntry = {
+                  id: candId,
+                  name: record.name,
+                  phone: (cand && cand.phone) || record.mobile,
+                  email: record.email,
+                  track: record.trackLabel,
+                  validity: record.validity,
+                  expiry: (cand && cand.expiry) || expiryIso,
+                  status: 'Pending Approval',
+                  approvalStatus: 'pending',
+                  approvalNote: (cand && cand.approvalNote) || record.approvalNote,
+                  feePaid: record.feePaid,
+                  couponCode: record.couponCode,
+                  feeDiscount: record.feeDiscount,
+                  whatsappGroupAdded: true,
+                  telegramGroupAdded: true,
+                  photo: ''
+                };
+                const filteredCms = list.filter(function (x) {
+                  return x.id !== candId && x.email !== record.email;
+                });
+                filteredCms.unshift(cmsEntry);
+                cmsObj.candidates = filteredCms;
+                localStorage.setItem('rmvidya_cms_v1', JSON.stringify(cmsObj));
+              } catch (err) {}
+
+              if (openWaGroupLink) openWaGroupLink.href = waUrl;
+              if (openTgGroupLink) openTgGroupLink.href = tgUrl;
+              if (successTitle) {
+                successTitle.textContent = isFullWaiver
+                  ? '100% Fee Redemption Request Submitted (' + candId + ') — Pending Admin Approval'
+                  : 'Registration Request Submitted (' + candId + ') — Pending Admin Approval';
+              }
+              if (successGroupMsg) {
+                successGroupMsg.textContent = record.name + ', your registration request has been sent to the RM-Vidya Admin Control Panel for approval. Once approved by Admin, you can sign in immediately on Candidate Login.';
+              }
+              status.classList.remove('hidden');
+              status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            })
+            .catch(function () {
+              status.classList.remove('hidden');
+              status.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            })
+            .finally(function () {
+              if (submitBtn) submitBtn.disabled = false;
+            });
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

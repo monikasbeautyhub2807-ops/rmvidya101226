@@ -1,0 +1,8 @@
+{
+  "name": "RM-Vidya — Stenography, Typing & Computer MCQ Test Portal",
+  "description": "Online stenography dictation, English & Hindi typing practice, and computer MCQ exam portal for Indian government skill test aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

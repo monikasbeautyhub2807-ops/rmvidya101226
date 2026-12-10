@@ -1,0 +1,530 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RM-Vidya — Test Result Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Gelasio:wght@600;700&amp;family=Lato:wght@400;700&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=Noto+Sans+Gurmukhi:wght@400;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+    <meta name="description" content="Review detailed RM-Vidya exam results, accuracy breakdown, question-by-question answers, and performance metrics." />
+  <meta property="og:title" content="RM-Vidya — Test Result Dashboard" />
+  <meta property="og:description" content="Review detailed RM-Vidya exam results, accuracy breakdown, question-by-question answers, and performance metrics." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/jpeg" href="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <script type="module" src="/src/scripts/site-common.js"></script>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-screen===min-h-screen">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-light-surface-container-low border-b border-light-outline-variant relative z-40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-1.5 flex flex-wrap items-center justify-between sm:justify-end gap-2 sm:gap-gutter-md">
+        <div id="google_translate_element" class="relative group">
+          <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs bg-light-surface-container-lowest border border-light-outline-variant rounded-sm px-2.5 py-1 shadow-sm text-label-sm font-label text-light-on-surface hover:border-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">translate</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline text-light-on-surface-variant">Google Translate:</span>
+            <span data-design-text-token="label-sm" class="font-bold text-light-primary">English</span>
+            <span class="material-symbols-outlined text-body-sm text-light-on-surface-variant" aria-hidden="true">expand_more</span>
+          </button>
+
+          <div class="hidden group-hover:block group-focus-within:block absolute left-0 sm:left-auto sm:right-0 top-full pt-1.5 w-56 z-50">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-xl py-1.5 flex flex-col">
+              <div class="px-3 py-1.5 border-b border-light-outline-variant flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Select Language</span>
+                <span class="material-symbols-outlined text-body-sm text-light-primary" aria-hidden="true">g_translate</span>
+              </div>
+              <a href="#lang-en" class="flex items-center justify-between px-3 py-2 text-label-sm font-label bg-light-surface-container-low text-light-primary font-bold">
+                <span data-design-text-token="label-sm">English</span>
+                <span class="material-symbols-outlined text-body-sm" aria-hidden="true">check</span>
+              </a>
+              <a href="#lang-hi" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">हिन्दी (Hindi)</span>
+              </a>
+              <a href="#lang-pa" class="px-3 py-2 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-sm">ਪੰਜਾਬੀ (Punjabi)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <span class="hidden sm:inline-block h-4 w-px bg-light-outline-variant" aria-hidden="true"></span>
+
+        <a href="/login.html" class="inline-flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">login</span>
+          <span data-design-text-token="label-sm">Login / Register</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant shadow-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-page-margin py-2.5 sm:py-3 flex items-center justify-between gap-3 lg:gap-gutter-lg">
+        <a href="/index.html" class="rmvidya-brand-lockup flex items-center gap-2.5 sm:gap-gutter-sm shrink-0">
+          <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem Logo" class="rmvidya-emblem-ring w-14 h-14 sm:w-20 sm:h-20 lg:w-24 lg:h-24 rounded-full object-cover shrink-0">
+          <div class="flex flex-col">
+            <span data-design-text-token="display-sm" class="rmvidya-brand-wordmark font-headline text-2xl sm:text-4xl lg:text-[44px] font-bold whitespace-nowrap"><span class="rmvidya-brand-rm">RM</span><span class="rmvidya-brand-dash">-</span><span class="rmvidya-brand-vidya">Vidya</span></span>
+            <span data-design-text-token="label-sm" class="rmvidya-brand-motto font-devanagari text-label-sm font-bold text-light-tertiary mt-1">ज्ञान से नई उड़ान</span>
+            <span data-design-text-token="label-sm" class="hidden sm:inline font-label text-label-sm text-light-on-surface-variant">Computer, Steno &amp; Typing Portal</span>
+          </div>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-4 xl:gap-6">
+          <a href="/index.html" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="/#about" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">About RM-Vidya</span>
+          </a>
+          <div class="relative group" data-courses-dropdown>
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary border-b-2 border-light-primary pb-1 transition-colors duration-state-change ease-state-change whitespace-nowrap">
+              <span data-design-text-token="label-lg">Courses</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-64 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="/mcq-dashboard.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Computer MCQ Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/mcq-dashboard.html?tab=govt-exam" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Govt. Exam Preparation Mock Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/typing-test.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Typing Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/stenography-test.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Stenography Test</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+                <a href="/competitive-exams.html" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-light-on-surface hover:bg-light-surface-container-low hover:text-light-primary transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Competitive Exams &amp; Govt. Jobs</span>
+                  <span class="material-symbols-outlined text-body-sm" aria-hidden="true">chevron_right</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="relative group">
+            <button type="button" aria-expanded="false" aria-haspopup="true" onclick="const m=this.nextElementSibling; const open=!m.classList.contains(&#39;hidden&#39;); m.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(!open));" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+              <span data-design-text-token="label-lg">MS-Office</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="hidden group-hover:block group-focus-within:block absolute left-0 top-full pt-2 w-56 z-50">
+              <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md shadow-lg py-2 flex flex-col">
+                <a href="/ms-office.html?app=word" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#1E3E70] hover:bg-blue-50 font-bold"><span>MS-Word</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">description</span></a>
+                <a href="/ms-office.html?app=excel" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#155231] hover:bg-emerald-50 font-bold"><span>MS-Excel</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">table_chart</span></a>
+                <a href="/ms-office.html?app=powerpoint" class="flex items-center justify-between px-4 py-2.5 text-label-sm font-label text-[#8C331C] hover:bg-orange-50 font-bold"><span>MS-PowerPoint</span><span class="material-symbols-outlined text-body-sm" aria-hidden="true">slideshow</span></a>
+              </div>
+            </div>
+          </div>
+          <a href="/#guidance" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Guidance Videos</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change ease-state-change pb-1 whitespace-nowrap">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-gutter-sm shrink-0">
+          <a data-component-id="button-icon" data-component-type="button" data-component-variant="icon" href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp (+91 9992502807)" title="Chat on WhatsApp: +91 9992502807" class="inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-light-tertiary text-light-on-tertiary shadow-md hover:-translate-y-0.5 active:translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-tertiary transition-transform duration-state-change ease-state-change">
+            <svg class="w-5 h-5 sm:w-6 sm:h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path>
+            </svg>
+          </a>
+          <button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Toggle navigation menu" onclick="const d=document.getElementById(&#39;mobile-nav-drawer&#39;); const open=d.classList.contains(&#39;hidden&#39;); d.classList.toggle(&#39;hidden&#39;); this.setAttribute(&#39;aria-expanded&#39;, String(open));" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-primary hover:border-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Mobile Navigation" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface-container-low px-4 sm:px-page-margin py-3">
+        <div class="flex flex-col gap-1">
+          <a href="/index.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Home</a>
+          <a href="/mcq-dashboard.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Computer MCQ Tests</a>
+          <a href="/mcq-dashboard.html?tab=govt-exam" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Govt. Exam Preparation Mock Tests</a>
+          <a href="/typing-test.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Typing Test &amp; Learn Typing</a>
+          <a href="/ms-office.html?app=word" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-[#1E3E70] hover:bg-light-surface-container-lowest">MS-Office (Word, Excel &amp; PowerPoint)</a>
+          <a href="/stenography-test.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Stenography Test</a>
+          <a href="/competitive-exams.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-on-surface hover:bg-light-surface-container-lowest">Competitive Exams &amp; Govt. Jobs</a>
+          <a href="/results.html" class="px-3 py-2.5 rounded-sm font-label text-label-lg text-light-primary bg-light-surface-container-lowest">My Results</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 bg-light-surface surface-3d-texture">
+      <!-- Result Dashboard Header Banner -->
+      <section class="bg-light-surface-container-low border-b border-light-outline-variant py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-page-margin flex flex-col lg:flex-row lg:items-center lg:justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-label-sm font-label text-light-on-surface-variant">
+              <a href="/index.html" class="hover:text-light-primary">Home</a>
+              <span aria-hidden="true">/</span>
+              <span>Courses</span>
+              <span aria-hidden="true">/</span>
+              <a href="/mcq-test.html" class="hover:text-light-primary">Computer MCQ Test</a>
+              <span aria-hidden="true">/</span>
+              <span class="text-light-primary font-bold">Test Result Dashboard</span>
+            </nav>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+              Test Result Dashboard <span class="text-light-tertiary">— Qualified</span>
+            </h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              Computer MCQ Test (Mock Exam #01) • 30 Questions • 15 Minutes • Completed on 02 Dec 2026
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <!-- Candidate Photo & Identity Badge -->
+            <div class="card-3d-metric border border-accent-gold rounded-md px-3.5 py-2 flex items-center gap-gutter-sm">
+              <img referrerpolicy="no-referrer" src="/assets/images/candidate-avatar-ananya.jpg" alt="Candidate Photo — Ananya Sharma" class="w-12 h-12 rounded-md object-cover border-2 border-accent-gold shadow-sm shrink-0">
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface font-bold leading-tight">Ananya Sharma</span>
+                <span data-design-text-token="body-sm" class="font-mono text-body-sm text-light-on-surface-variant tabular-nums leading-tight">ID: RMV-2026-1042</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary leading-tight">Verified Candidate</span>
+              </div>
+            </div>
+
+            <a href="/mcq-test.html" class="btn-3d-navy inline-flex items-center gap-gutter-xs px-5 py-3 rounded-md text-light-on-primary font-label text-label-lg">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">replay</span>
+              <span data-design-text-token="label-lg">Retake Test</span>
+            </a>
+            <a href="/#courses" class="btn-3d-gold inline-flex items-center gap-gutter-xs px-5 py-3 rounded-md text-white font-label text-label-lg">
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">grid_view</span>
+              <span data-design-text-token="label-lg">All Courses</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Congratulations Banner -->
+      <section aria-label="Qualification Congratulations" class="pt-gutter-lg">
+        <div class="max-w-7xl mx-auto px-page-margin">
+          <div class="card-3d-metric border-2 border-accent-gold rounded-md p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-gutter-md">
+            <div class="flex items-start sm:items-center gap-gutter-md">
+              <div class="w-12 h-12 rounded-full bg-light-tertiary text-light-on-tertiary flex items-center justify-center shrink-0 shadow-md">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">emoji_events</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-tertiary">
+                  Congratulations! You have cleared the Computer MCQ Test.
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Well done! You surpassed the qualifying cut-off with 86.7% overall score and 89.7% accuracy.
+                </p>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="self-start sm:self-center shrink-0 px-4 py-1.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm">
+              Qualified • Merit List
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 KPI Summary Cards -->
+      <section aria-label="Result Summary" class="py-gutter-xl border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- 1. Total Score (Royal Indigo & Sky Theme) -->
+          <article class="rounded-lg overflow-hidden h-full border-2 border-indigo-400 bg-gradient-to-br from-indigo-50 via-white to-sky-50 shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+            <div class="bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-700 text-white px-5 py-3 flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-sky-100">Total Score</span>
+              <span class="material-symbols-outlined text-headline-md text-white" aria-hidden="true">score</span>
+            </div>
+            <div class="p-5 bg-indigo-50/70 flex-1 flex flex-col gap-1 border-t border-indigo-200">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-indigo-950 tabular-nums">26 / 30</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-indigo-800 font-bold">86.7% • Passed Cut-off (60%)</p>
+            </div>
+          </article>
+
+          <!-- 2. Accuracy (Warm Saffron & Terracotta Amber Theme) -->
+          <article class="rounded-lg overflow-hidden h-full border-2 border-amber-400 bg-gradient-to-br from-amber-50 via-white to-orange-50 shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+            <div class="bg-gradient-to-r from-orange-700 via-amber-700 to-amber-600 text-white px-5 py-3 flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-amber-100">Accuracy</span>
+              <span class="material-symbols-outlined text-headline-md text-white" aria-hidden="true">verified</span>
+            </div>
+            <div class="p-5 bg-amber-50/70 flex-1 flex flex-col gap-1 border-t border-amber-200">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-orange-950 tabular-nums">89.7%</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-amber-900 tabular-nums">26 Correct • 3 Incorrect • 1 Skipped</p>
+            </div>
+          </article>
+
+          <!-- 3. Time Taken (Royal Violet & Berry Magenta Theme) -->
+          <article class="rounded-lg overflow-hidden h-full border-2 border-purple-400 bg-gradient-to-br from-purple-50 via-white to-fuchsia-50 shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+            <div class="bg-gradient-to-r from-purple-700 via-fuchsia-700 to-pink-700 text-white px-5 py-3 flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-fuchsia-100">Time Taken</span>
+              <span class="material-symbols-outlined text-headline-md text-white" aria-hidden="true">timer</span>
+            </div>
+            <div class="p-5 bg-purple-50/70 flex-1 flex flex-col gap-1 border-t border-purple-200">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-purple-950 tabular-nums">11m 48s</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-purple-900 tabular-nums">Out of 15:00 Allowed (3m 12s saved)</p>
+            </div>
+          </article>
+
+          <!-- 4. All-India Rank (Lush Emerald & Deep Teal Theme) -->
+          <article class="rounded-lg overflow-hidden h-full border-2 border-emerald-400 bg-gradient-to-br from-emerald-50 via-white to-teal-50 shadow-lg flex flex-col justify-between transition-transform duration-200 hover:-translate-y-0.5">
+            <div class="bg-gradient-to-r from-emerald-700 via-teal-700 to-cyan-700 text-white px-5 py-3 flex items-center justify-between gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-100">All-India Rank</span>
+              <span class="material-symbols-outlined text-headline-md text-white" aria-hidden="true">leaderboard</span>
+            </div>
+            <div class="p-5 bg-emerald-50/70 flex-1 flex flex-col gap-1 border-t border-emerald-200">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-emerald-950 tabular-nums">#142</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-emerald-900 tabular-nums">Top 4% of 3,840 Candidates</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Topic Breakdown & Question-by-Question Review -->
+      <section class="py-gutter-xl">
+        <div class="max-w-7xl mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+          <!-- Left Column: Topic-Wise Performance Breakdown -->
+          <div class="lg:col-span-5 card-3d-metric border border-light-outline-variant rounded-md p-6 flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-xs">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Topic-Wise Performance</h2>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">5 Sections</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-label-sm font-label">
+                  <span>MS Excel &amp; Shortcuts</span>
+                  <span class="tabular-nums text-light-tertiary font-bold">6 / 6 (100%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-tertiary rounded-full w-full"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-label-sm font-label">
+                  <span>MS Word &amp; Formatting</span>
+                  <span class="tabular-nums text-light-primary font-bold">6 / 7 (85.7%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full w-[86%]"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-label-sm font-label">
+                  <span>Operating Systems &amp; Memory</span>
+                  <span class="tabular-nums text-light-primary font-bold">5 / 6 (83.3%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full w-[83%]"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-label-sm font-label">
+                  <span>Internet &amp; Networking</span>
+                  <span class="tabular-nums text-light-primary font-bold">5 / 6 (83.3%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-light-primary rounded-full w-[83%]"></div>
+                </div>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between text-label-sm font-label">
+                  <span>Number Systems &amp; Hardware</span>
+                  <span class="tabular-nums text-light-on-surface font-bold">4 / 5 (80%)</span>
+                </div>
+                <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+                  <div class="h-full bg-accent-gold rounded-full w-[80%]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Question-by-Question Answer Review -->
+          <div class="lg:col-span-7 card-3d-metric border border-light-outline-variant rounded-md p-6 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-light-outline-variant pb-gutter-sm">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Answer Key &amp; Review</h2>
+              <div class="flex flex-wrap items-center gap-gutter-xs" role="tablist" aria-label="Filter Review Questions">
+                <button type="button" data-filter="all" class="filter-btn px-3 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm">All (30)</button>
+                <button type="button" data-filter="correct" class="filter-btn px-3 py-1 rounded-sm bg-light-surface-container text-light-on-surface font-label text-label-sm border border-light-outline-variant">Correct (26)</button>
+                <button type="button" data-filter="incorrect" class="filter-btn px-3 py-1 rounded-sm bg-light-surface-container text-light-on-surface font-label text-label-sm border border-light-outline-variant">Incorrect (3)</button>
+              </div>
+            </div>
+
+            <div id="review-list" class="flex flex-col gap-gutter-sm">
+              <article data-status="correct" class="review-item bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Q1 • MS Excel &amp; Shortcuts</span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm">Correct (+1)</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-bold">Which shortcut key is used to insert a new worksheet in Microsoft Excel?</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Your Answer: <strong class="text-light-tertiary">Shift + F11</strong> • Correct Answer: <strong class="text-light-tertiary">Shift + F11</strong></p>
+              </article>
+
+              <article data-status="incorrect" class="review-item bg-light-surface-container-lowest border border-light-error/40 rounded-md p-4 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Q4 • MS Word &amp; Shortcuts</span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-error text-light-on-error font-label text-label-sm">Incorrect (0)</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-bold">In MS Word, which shortcut key opens the &#34;Find and Replace&#34; dialog box?</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Your Answer: <strong class="text-light-error">Ctrl + F</strong> • Correct Answer: <strong class="text-light-tertiary">Ctrl + H</strong></p>
+              </article>
+
+              <article data-status="correct" class="review-item bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">Q5 • Number Systems</span>
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-full bg-light-tertiary text-light-on-tertiary font-label text-label-sm">Correct (+1)</span>
+                </div>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface font-bold">What is the base (radix) of the hexadecimal number system?</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Your Answer: <strong class="text-light-tertiary">16</strong> • Correct Answer: <strong class="text-light-tertiary">16</strong></p>
+              </article>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section with Deep Slate Canvas & Recessed Inputs -->
+    <footer id="contact" class="bg-footer-parchment text-on-footer-parchment border-t-4 border-accent-gold">
+      <div class="max-w-7xl mx-auto px-page-margin py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left Column: Brand, Address, Portals -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img referrerpolicy="no-referrer" src="/assets/aistudio/SAVE_20261205_141819_a7ecef24.jpg" alt="RM-Vidya Emblem" class="w-16 h-16 rounded-full object-cover border-2 border-accent-gold shadow-md shrink-0">
+              <div>
+                <h3 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-accent-gold leading-none">RM-Vidya</h3>
+                <p data-design-text-token="label-sm" class="font-devanagari text-label-sm text-on-footer-parchment mt-1">ज्ञान से नई उड़ान</p>
+                <p data-design-text-token="label-sm" class="font-label text-label-sm text-accent-gold mb-1">Computer, Steno &amp; Typing Portal</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-footer-parchment">
+                  A leading comprehensive online platform for Computer &amp; shorthand learning, dictation, and typing, integrated with traditional wisdom for professional growth.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs text-body-sm">
+              <p data-design-text-token="body-sm"><span class="font-bold">Address:</span> Sector 19, Panchkula-134113 (Hry.)</p>
+              <p data-design-text-token="body-sm" class="tabular-nums"><span class="font-bold">Phone:</span> +91 9992502807</p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md text-label-sm font-label">
+              <a href="/login.html" class="underline hover:text-accent-gold">
+                <span data-design-text-token="label-sm">Login / Register</span>
+              </a>
+              <a href="/admin-login.html" class="underline hover:text-accent-gold">
+                <span data-design-text-token="label-sm">Admin / Login</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Column: Feedback Form with Recessed 3D Inputs -->
+          <div class="lg:col-span-5">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment mb-gutter-sm">Feedback Form</h3>
+            <form id="feedback-form" class="flex flex-col gap-gutter-sm">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Name</span>
+                  <input type="text" required placeholder="Your full name" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                </label>
+
+                <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">WhatsApp Number</span>
+                  <input type="tel" inputmode="numeric" required placeholder="WhatsApp number" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+                </label>
+              </div>
+
+              <label data-component-id="input-field-email" data-component-type="input-field" data-component-variant="email" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Gmail</span>
+                <input type="email" required placeholder="yourname@gmail.com" class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-footer-parchment">Message</span>
+                <textarea rows="2" required placeholder="Share your feedback or question..." class="input-3d-recessed w-full rounded-sm border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1.5 font-body text-body-sm text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:outline-none focus:ring-1 focus:ring-light-primary"></textarea>
+              </label>
+
+              <div class="flex items-center gap-gutter-md">
+                <button type="submit" class="btn-3d-gold px-5 py-2 rounded-sm text-white font-label text-label-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-gold transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-sm">Submit Feedback</span>
+                </button>
+                <span id="feedback-status" class="hidden font-body text-body-sm text-accent-gold font-bold" role="status">
+                  Thank you! Your feedback has been received.
+                </span>
+              </div>
+            </form>
+          </div>
+
+          <!-- Right Column: Social Media -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-footer-parchment">Social Media</h3>
+            <ul class="flex flex-col gap-gutter-sm text-body-sm">
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">public</span>
+                <a href="https://www.facebook.com/rmvidya" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">@rm-vidya</span>
+                </a>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-accent-gold" aria-hidden="true">play_circle</span>
+                <a href="https://www.youtube.com/@RM-Vidya" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">/RM-Vidya</span>
+                </a>
+              </li>
+              <li class="flex items-center gap-gutter-sm">
+                <svg class="w-5 h-5 fill-whatsapp shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.328-5.141-4.531-.141-.203-1.219-1.625-1.219-3.109s.766-2.203 1.047-2.5c.266-.297.594-.375.797-.375.188 0 .391 0 .563.016.172.016.406-.078.641.484.25.578.828 2.016.906 2.156.078.156.125.328.016.531-.094.203-.156.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.313-.125.625.188.313.813 1.344 1.75 2.172 1.203 1.078 2.219 1.406 2.531 1.563.313.156.5.125.688-.078.188-.219.797-.938 1.016-1.25.203-.313.422-.266.703-.156.297.109 1.844.875 2.156 1.031.313.156.516.234.594.359.078.141.078.797-.172 1.5z"></path>
+                </svg>
+                <a href="https://wa.me/919992502807" target="_blank" rel="noopener noreferrer" class="hover:underline font-label text-label-sm">
+                  <span data-design-text-token="label-sm">+91 9992502807</span>
+                </a>
+              </li>
+            </ul>
+            <div class="pt-gutter-xs">
+              <a href="https://www.youtube.com/@RM-Vidya" target="_blank" rel="noopener noreferrer" class="btn-3d-gold inline-flex items-center gap-gutter-xs px-4 py-2 rounded-sm text-white font-label text-label-sm transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">smart_display</span>
+                <span data-design-text-token="label-sm">RM-Vidya YouTube Channel</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const buttons = document.querySelectorAll('.filter-btn');
+      const items = document.querySelectorAll('.review-item');
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const filter = btn.dataset.filter;
+          buttons.forEach(function (b) {
+            b.className = 'filter-btn px-3 py-1 rounded-sm bg-light-surface-container text-light-on-surface font-label text-label-sm border border-light-outline-variant';
+          });
+          btn.className = 'filter-btn px-3 py-1 rounded-sm bg-light-primary text-light-on-primary font-label text-label-sm';
+          items.forEach(function (item) {
+            if (filter === 'all' || item.dataset.status === filter) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      const form = document.getElementById('feedback-form');
+      const status = document.getElementById('feedback-status');
+      if (form && status) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          status.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
